@@ -1,0 +1,582 @@
+Init:
+PI 0 in Array 0 Row 0
+PI 1 in Array 0 Row 1
+PI 2 in Array 0 Row 2
+PI 3 in Array 0 Row 3
+PI 4 in Array 0 Row 4
+PI 5 in Array 0 Row 5
+PI 6 in Array 0 Row 6
+PI 7 in Array 0 Row 7
+
+Compute:
+Compute MAJ in Array 0: ( C1, Row 4, Row 5 ) -> Row 8
+Compute MAJ in Array 0: ( C0, ! Row 6, Row 7 ) -> Row 9
+Compute MAJ in Array 0: ( C0, ! Row 8, Row 9 ) -> Row 10
+Compute MAJ in Array 0: ( C0, Row 0, Row 2 ) -> Row 11
+Compute MAJ in Array 0: ( C1, Row 0, Row 2 ) -> Row 12
+Compute MAJ in Array 0: ( C1, Row 1, Row 3 ) -> Row 13
+Compute MAJ in Array 0: ( C0, Row 1, ! Row 3 ) -> Row 14
+Compute MAJ in Array 0: ( C1, Row 12, Row 13 ) -> Row 15
+Compute MAJ in Array 0: ( C0, ! Row 12, Row 14 ) -> Row 16
+Compute MAJ in Array 0: ( C0, ! Row 0, Row 2 ) -> Row 17
+Compute MAJ in Array 0: ( C0, ! Row 13, Row 17 ) -> Row 18
+Compute MAJ in Array 0: ( C0, Row 0, ! Row 2 ) -> Row 19
+Compute MAJ in Array 0: ( C0, ! Row 13, Row 19 ) -> Row 20
+Compute MAJ in Array 0: ( C0, Row 14, Row 19 ) -> Row 21
+Compute MAJ in Array 0: ( C0, Row 14, Row 17 ) -> Row 22
+Compute MAJ in Array 0: ( C0, Row 11, Row 14 ) -> Row 14
+Compute MAJ in Array 0: ( C0, ! Row 1, Row 3 ) -> Row 23
+Compute MAJ in Array 0: ( C0, ! Row 12, Row 23 ) -> Row 24
+Compute MAJ in Array 0: ( C0, Row 19, Row 23 ) -> Row 25
+Compute MAJ in Array 0: ( C0, Row 1, Row 3 ) -> Row 26
+Compute MAJ in Array 0: ( C0, ! Row 12, Row 26 ) -> Row 12
+Compute MAJ in Array 0: ( C0, Row 19, Row 26 ) -> Row 19
+Compute MAJ in Array 0: ( C0, Row 17, Row 23 ) -> Row 27
+Compute MAJ in Array 0: ( C0, Row 11, Row 23 ) -> Row 23
+Compute MAJ in Array 0: ( C0, Row 17, Row 26 ) -> Row 17
+Compute MAJ in Array 0: ( C0, Row 11, Row 26 ) -> Row 26
+Compute MAJ in Array 0: ( C0, Row 4, ! Row 5 ) -> Row 28
+Compute MAJ in Array 0: ( C0, Row 9, Row 28 ) -> Row 29
+Compute MAJ in Array 0: ( C0, ! Row 4, Row 5 ) -> Row 30
+Compute MAJ in Array 0: ( C0, Row 9, Row 30 ) -> Row 31
+Compute MAJ in Array 0: ( C0, Row 20, Row 31 ) -> Row 32
+Compute MAJ in Array 0: ( C0, Row 4, Row 5 ) -> Row 33
+Compute MAJ in Array 0: ( C0, Row 9, Row 33 ) -> Row 9
+Compute MAJ in Array 0: ( C0, Row 6, Row 7 ) -> Row 34
+Compute MAJ in Array 0: ( C0, ! Row 8, Row 34 ) -> Row 35
+Compute MAJ in Array 0: ( C0, Row 28, Row 34 ) -> Row 36
+Compute MAJ in Array 0: ( C0, Row 30, Row 34 ) -> Row 37
+Compute MAJ in Array 0: ( C0, Row 33, Row 34 ) -> Row 34
+Compute MAJ in Array 0: ( C1, Row 6, Row 7 ) -> Row 38
+Compute MAJ in Array 0: ( C1, Row 8, Row 38 ) -> Row 39
+Compute MAJ in Array 0: ( C0, Row 20, ! Row 39 ) -> Row 40
+Compute MAJ in Array 0: ( C0, Row 18, ! Row 39 ) -> Row 41
+Compute MAJ in Array 0: ( C0, Row 28, ! Row 38 ) -> Row 42
+Compute MAJ in Array 0: ( C0, Row 20, Row 42 ) -> Row 43
+Compute MAJ in Array 0: ( C0, Row 30, ! Row 38 ) -> Row 44
+Compute MAJ in Array 0: ( C0, Row 33, ! Row 38 ) -> Row 38
+Compute MAJ in Array 0: ( C0, Row 6, ! Row 7 ) -> Row 45
+Compute MAJ in Array 0: ( C0, ! Row 8, Row 45 ) -> Row 8
+Compute MAJ in Array 0: ( C0, Row 28, Row 45 ) -> Row 28
+Compute MAJ in Array 0: ( C0, Row 12, Row 28 ) -> Row 46
+Compute MAJ in Array 0: ( C0, Row 19, Row 28 ) -> Row 47
+Compute MAJ in Array 0: ( C0, Row 27, Row 28 ) -> Row 48
+Compute MAJ in Array 0: ( C0, Row 23, Row 28 ) -> Row 49
+Compute MAJ in Array 0: ( C0, Row 17, Row 28 ) -> Row 50
+Compute MAJ in Array 0: ( C0, Row 26, Row 28 ) -> Row 51
+Compute MAJ in Array 0: ( C0, Row 30, Row 45 ) -> Row 30
+Compute MAJ in Array 0: ( C0, ! Row 15, Row 30 ) -> Row 52
+Compute MAJ in Array 0: ( C0, Row 16, Row 30 ) -> Row 53
+Compute MAJ in Array 0: ( C0, Row 21, Row 30 ) -> Row 54
+Compute MAJ in Array 0: ( C0, Row 33, Row 45 ) -> Row 33
+Compute MAJ in Array 0: ( C0, Row 11, ! Row 13 ) -> Row 11
+Compute MAJ in Array 0: ( C0, Row 30, Row 11 ) -> Row 13
+Compute MAJ in Array 0: ( C0, Row 10, Row 20 ) -> Row 45
+Compute MAJ in Array 0: ( C0, Row 10, Row 18 ) -> Row 55
+Compute MAJ in Array 0: ( C0, Row 20, Row 29 ) -> Row 56
+Compute MAJ in Array 0: ( C0, Row 18, Row 29 ) -> Row 57
+Compute MAJ in Array 0: ( C0, Row 18, Row 31 ) -> Row 58
+Compute MAJ in Array 0: ( C0, Row 20, Row 9 ) -> Row 59
+Compute MAJ in Array 0: ( C0, Row 18, Row 9 ) -> Row 60
+Compute MAJ in Array 0: ( C0, Row 20, Row 35 ) -> Row 61
+Compute MAJ in Array 0: ( C0, Row 18, Row 35 ) -> Row 62
+Compute MAJ in Array 0: ( C0, Row 18, Row 36 ) -> Row 63
+Compute MAJ in Array 0: ( C0, Row 20, Row 37 ) -> Row 64
+Compute MAJ in Array 0: ( C0, Row 18, Row 37 ) -> Row 65
+Compute MAJ in Array 0: ( C0, Row 20, Row 34 ) -> Row 66
+Compute MAJ in Array 0: ( C0, Row 18, Row 34 ) -> Row 67
+Compute MAJ in Array 0: ( C0, Row 18, Row 42 ) -> Row 68
+Compute MAJ in Array 0: ( C0, Row 20, Row 44 ) -> Row 69
+Compute MAJ in Array 0: ( C0, Row 18, Row 44 ) -> Row 70
+Compute MAJ in Array 0: ( C0, Row 19, Row 44 ) -> Row 71
+Compute MAJ in Array 0: ( C0, ! Row 15, Row 38 ) -> Row 72
+Compute MAJ in Array 0: ( C0, Row 20, Row 38 ) -> Row 73
+Compute MAJ in Array 0: ( C0, Row 16, Row 38 ) -> Row 74
+Compute MAJ in Array 0: ( C0, Row 21, Row 38 ) -> Row 75
+Compute MAJ in Array 0: ( C0, Row 18, Row 38 ) -> Row 76
+Compute MAJ in Array 0: ( C0, Row 38, Row 11 ) -> Row 77
+Compute MAJ in Array 0: ( C0, Row 22, Row 38 ) -> Row 78
+Compute MAJ in Array 0: ( C0, Row 14, Row 38 ) -> Row 79
+Compute MAJ in Array 0: ( C0, Row 24, Row 38 ) -> Row 80
+Compute MAJ in Array 0: ( C0, Row 25, Row 38 ) -> Row 81
+Compute MAJ in Array 0: ( C0, Row 12, Row 38 ) -> Row 82
+Compute MAJ in Array 0: ( C0, Row 19, Row 38 ) -> Row 83
+Compute MAJ in Array 0: ( C0, Row 27, Row 38 ) -> Row 84
+Compute MAJ in Array 0: ( C0, Row 23, Row 38 ) -> Row 85
+Compute MAJ in Array 0: ( C0, Row 17, Row 38 ) -> Row 86
+Compute MAJ in Array 0: ( C0, Row 26, Row 38 ) -> Row 38
+Compute MAJ in Array 0: ( C0, ! Row 15, Row 8 ) -> Row 87
+Compute MAJ in Array 0: ( C0, Row 20, Row 8 ) -> Row 88
+Compute MAJ in Array 0: ( C0, Row 16, Row 8 ) -> Row 89
+Compute MAJ in Array 0: ( C0, Row 21, Row 8 ) -> Row 90
+Compute MAJ in Array 0: ( C0, Row 18, Row 8 ) -> Row 91
+Compute MAJ in Array 0: ( C0, Row 8, Row 11 ) -> Row 92
+Compute MAJ in Array 0: ( C0, Row 22, Row 8 ) -> Row 93
+Compute MAJ in Array 0: ( C0, Row 14, Row 8 ) -> Row 94
+Compute MAJ in Array 0: ( C0, Row 24, Row 8 ) -> Row 95
+Compute MAJ in Array 0: ( C0, Row 25, Row 8 ) -> Row 96
+Compute MAJ in Array 0: ( C0, Row 12, Row 8 ) -> Row 97
+Compute MAJ in Array 0: ( C0, Row 19, Row 8 ) -> Row 98
+Compute MAJ in Array 0: ( C0, Row 27, Row 8 ) -> Row 99
+Compute MAJ in Array 0: ( C0, Row 23, Row 8 ) -> Row 100
+Compute MAJ in Array 0: ( C0, Row 17, Row 8 ) -> Row 101
+Compute MAJ in Array 0: ( C0, Row 26, Row 8 ) -> Row 8
+Compute MAJ in Array 0: ( C0, ! Row 15, Row 28 ) -> Row 102
+Compute MAJ in Array 0: ( C0, Row 20, Row 28 ) -> Row 103
+Compute MAJ in Array 0: ( C0, Row 16, Row 28 ) -> Row 104
+Compute MAJ in Array 0: ( C0, Row 21, Row 28 ) -> Row 105
+Compute MAJ in Array 0: ( C0, Row 18, Row 28 ) -> Row 106
+Compute MAJ in Array 0: ( C0, Row 28, Row 11 ) -> Row 107
+Compute MAJ in Array 0: ( C0, Row 22, Row 28 ) -> Row 108
+Compute MAJ in Array 0: ( C0, Row 14, Row 28 ) -> Row 109
+Compute MAJ in Array 0: ( C0, Row 24, Row 28 ) -> Row 110
+Compute MAJ in Array 0: ( C0, Row 25, Row 28 ) -> Row 28
+Compute MAJ in Array 0: ( C0, Row 20, Row 30 ) -> Row 111
+Compute MAJ in Array 0: ( C0, Row 18, Row 30 ) -> Row 112
+Compute MAJ in Array 0: ( C0, Row 22, Row 30 ) -> Row 113
+Compute MAJ in Array 0: ( C0, Row 14, Row 30 ) -> Row 114
+Compute MAJ in Array 0: ( C0, Row 24, Row 30 ) -> Row 115
+Compute MAJ in Array 0: ( C0, Row 25, Row 30 ) -> Row 116
+Compute MAJ in Array 0: ( C0, Row 12, Row 30 ) -> Row 117
+Compute MAJ in Array 0: ( C0, Row 19, Row 30 ) -> Row 118
+Compute MAJ in Array 0: ( C0, Row 27, Row 30 ) -> Row 119
+Compute MAJ in Array 0: ( C0, Row 23, Row 30 ) -> Row 120
+Compute MAJ in Array 0: ( C0, Row 17, Row 30 ) -> Row 121
+Compute MAJ in Array 0: ( C0, Row 26, Row 30 ) -> Row 30
+Compute MAJ in Array 0: ( C0, Row 20, Row 36 ) -> Row 122
+Compute MAJ in Array 0: ( C0, Row 20, Row 33 ) -> Row 20
+Compute MAJ in Array 0: ( C0, Row 18, Row 33 ) -> Row 18
+Compute MAJ in Array 0: ( C0, Row 10, ! Row 15 ) -> Row 123
+Compute MAJ in Array 0: ( C0, Row 10, Row 21 ) -> Row 124
+Compute MAJ in Array 0: ( C0, Row 10, Row 11 ) -> Row 125
+Compute MAJ in Array 0: ( C0, Row 10, Row 22 ) -> Row 126
+Compute MAJ in Array 0: ( C0, Row 10, Row 14 ) -> Row 127
+Compute MAJ in Array 0: ( C0, Row 10, Row 24 ) -> Row 128
+Compute MAJ in Array 0: ( C0, Row 10, Row 25 ) -> Row 129
+Compute MAJ in Array 0: ( C0, Row 10, Row 12 ) -> Row 130
+Compute MAJ in Array 0: ( C0, Row 10, Row 19 ) -> Row 131
+Compute MAJ in Array 0: ( C0, Row 10, Row 27 ) -> Row 132
+Compute MAJ in Array 0: ( C0, Row 10, Row 23 ) -> Row 133
+Compute MAJ in Array 0: ( C0, Row 10, Row 17 ) -> Row 134
+Compute MAJ in Array 0: ( C0, Row 10, Row 26 ) -> Row 135
+Compute MAJ in Array 0: ( C0, Row 19, Row 29 ) -> Row 136
+Compute MAJ in Array 0: ( C0, Row 23, Row 29 ) -> Row 137
+Compute MAJ in Array 0: ( C0, Row 17, Row 29 ) -> Row 138
+Compute MAJ in Array 0: ( C0, Row 26, Row 29 ) -> Row 139
+Compute MAJ in Array 0: ( C0, ! Row 15, Row 31 ) -> Row 140
+Compute MAJ in Array 0: ( C0, Row 16, Row 31 ) -> Row 141
+Compute MAJ in Array 0: ( C0, Row 21, Row 31 ) -> Row 142
+Compute MAJ in Array 0: ( C0, Row 31, Row 11 ) -> Row 143
+Compute MAJ in Array 0: ( C0, Row 22, Row 31 ) -> Row 144
+Compute MAJ in Array 0: ( C0, Row 14, Row 31 ) -> Row 145
+Compute MAJ in Array 0: ( C0, Row 24, Row 31 ) -> Row 146
+Compute MAJ in Array 0: ( C0, Row 25, Row 31 ) -> Row 147
+Compute MAJ in Array 0: ( C0, Row 12, Row 31 ) -> Row 148
+Compute MAJ in Array 0: ( C0, Row 19, Row 31 ) -> Row 149
+Compute MAJ in Array 0: ( C0, Row 27, Row 31 ) -> Row 150
+Compute MAJ in Array 0: ( C0, Row 23, Row 31 ) -> Row 151
+Compute MAJ in Array 0: ( C0, Row 17, Row 31 ) -> Row 152
+Compute MAJ in Array 0: ( C0, Row 26, Row 31 ) -> Row 31
+Compute MAJ in Array 0: ( C0, Row 19, Row 9 ) -> Row 153
+Compute MAJ in Array 0: ( C0, Row 23, Row 9 ) -> Row 154
+Compute MAJ in Array 0: ( C0, Row 17, Row 9 ) -> Row 155
+Compute MAJ in Array 0: ( C0, Row 26, Row 9 ) -> Row 156
+Compute MAJ in Array 0: ( C0, Row 19, Row 35 ) -> Row 157
+Compute MAJ in Array 0: ( C0, Row 23, Row 35 ) -> Row 158
+Compute MAJ in Array 0: ( C0, Row 17, Row 35 ) -> Row 159
+Compute MAJ in Array 0: ( C0, Row 26, Row 35 ) -> Row 160
+Compute MAJ in Array 0: ( C0, Row 19, Row 36 ) -> Row 161
+Compute MAJ in Array 0: ( C0, Row 23, Row 36 ) -> Row 162
+Compute MAJ in Array 0: ( C0, Row 17, Row 36 ) -> Row 163
+Compute MAJ in Array 0: ( C0, Row 26, Row 36 ) -> Row 164
+Compute MAJ in Array 0: ( C0, Row 19, Row 37 ) -> Row 165
+Compute MAJ in Array 0: ( C0, Row 23, Row 37 ) -> Row 166
+Compute MAJ in Array 0: ( C0, Row 17, Row 37 ) -> Row 167
+Compute MAJ in Array 0: ( C0, Row 26, Row 37 ) -> Row 168
+Compute MAJ in Array 0: ( C0, Row 19, Row 34 ) -> Row 169
+Compute MAJ in Array 0: ( C0, Row 23, Row 34 ) -> Row 170
+Compute MAJ in Array 0: ( C0, Row 17, Row 34 ) -> Row 171
+Compute MAJ in Array 0: ( C0, Row 26, Row 34 ) -> Row 172
+Compute MAJ in Array 0: ( C0, Row 19, ! Row 39 ) -> Row 173
+Compute MAJ in Array 0: ( C0, Row 23, ! Row 39 ) -> Row 174
+Compute MAJ in Array 0: ( C0, Row 17, ! Row 39 ) -> Row 175
+Compute MAJ in Array 0: ( C0, Row 26, ! Row 39 ) -> Row 176
+Compute MAJ in Array 0: ( C0, Row 19, Row 42 ) -> Row 177
+Compute MAJ in Array 0: ( C0, Row 23, Row 42 ) -> Row 178
+Compute MAJ in Array 0: ( C0, Row 17, Row 42 ) -> Row 179
+Compute MAJ in Array 0: ( C0, Row 26, Row 42 ) -> Row 180
+Compute MAJ in Array 0: ( C0, Row 23, Row 44 ) -> Row 181
+Compute MAJ in Array 0: ( C0, Row 17, Row 44 ) -> Row 182
+Compute MAJ in Array 0: ( C0, Row 26, Row 44 ) -> Row 183
+Compute MAJ in Array 0: ( C0, ! Row 15, Row 33 ) -> Row 184
+Compute MAJ in Array 0: ( C0, Row 10, Row 16 ) -> Row 10
+Compute MAJ in Array 0: ( C0, Row 16, Row 33 ) -> Row 185
+Compute MAJ in Array 0: ( C0, Row 21, Row 33 ) -> Row 186
+Compute MAJ in Array 0: ( C0, Row 33, Row 11 ) -> Row 187
+Compute MAJ in Array 0: ( C0, Row 22, Row 33 ) -> Row 188
+Compute MAJ in Array 0: ( C0, Row 14, Row 33 ) -> Row 189
+Compute MAJ in Array 0: ( C0, Row 24, Row 33 ) -> Row 190
+Compute MAJ in Array 0: ( C0, Row 25, Row 33 ) -> Row 191
+Compute MAJ in Array 0: ( C0, Row 12, Row 33 ) -> Row 192
+Compute MAJ in Array 0: ( C0, Row 19, Row 33 ) -> Row 19
+Compute MAJ in Array 0: ( C0, Row 23, Row 33 ) -> Row 23
+Compute MAJ in Array 0: ( C0, Row 17, Row 33 ) -> Row 17
+Compute MAJ in Array 0: ( C0, Row 26, Row 33 ) -> Row 26
+Compute MAJ in Array 0: ( C0, ! Row 15, Row 34 ) -> Row 193
+Compute MAJ in Array 0: ( C0, Row 16, Row 34 ) -> Row 194
+Compute MAJ in Array 0: ( C0, Row 21, Row 34 ) -> Row 195
+Compute MAJ in Array 0: ( C0, Row 34, Row 11 ) -> Row 196
+Compute MAJ in Array 0: ( C0, Row 22, Row 34 ) -> Row 197
+Compute MAJ in Array 0: ( C0, Row 14, Row 34 ) -> Row 198
+Compute MAJ in Array 0: ( C0, Row 24, Row 34 ) -> Row 199
+Compute MAJ in Array 0: ( C0, Row 25, Row 34 ) -> Row 200
+Compute MAJ in Array 0: ( C0, Row 12, Row 34 ) -> Row 201
+Compute MAJ in Array 0: ( C0, Row 27, Row 34 ) -> Row 34
+Compute MAJ in Array 0: ( C1, Row 15, Row 39 ) -> Row 202
+Compute MAJ in Array 0: ( C0, Row 16, ! Row 39 ) -> Row 203
+Compute MAJ in Array 0: ( C0, Row 21, ! Row 39 ) -> Row 204
+Compute MAJ in Array 0: ( C0, ! Row 39, Row 11 ) -> Row 205
+Compute MAJ in Array 0: ( C0, Row 22, ! Row 39 ) -> Row 206
+Compute MAJ in Array 0: ( C0, Row 14, ! Row 39 ) -> Row 207
+Compute MAJ in Array 0: ( C0, Row 24, ! Row 39 ) -> Row 208
+Compute MAJ in Array 0: ( C0, Row 25, ! Row 39 ) -> Row 209
+Compute MAJ in Array 0: ( C0, Row 12, ! Row 39 ) -> Row 210
+Compute MAJ in Array 0: ( C0, Row 27, ! Row 39 ) -> Row 39
+Compute MAJ in Array 0: ( C0, ! Row 15, Row 42 ) -> Row 211
+Compute MAJ in Array 0: ( C0, Row 16, Row 42 ) -> Row 212
+Compute MAJ in Array 0: ( C0, Row 21, Row 42 ) -> Row 213
+Compute MAJ in Array 0: ( C0, Row 42, Row 11 ) -> Row 214
+Compute MAJ in Array 0: ( C0, Row 22, Row 42 ) -> Row 215
+Compute MAJ in Array 0: ( C0, Row 14, Row 42 ) -> Row 216
+Compute MAJ in Array 0: ( C0, Row 24, Row 42 ) -> Row 217
+Compute MAJ in Array 0: ( C0, Row 25, Row 42 ) -> Row 218
+Compute MAJ in Array 0: ( C0, Row 12, Row 42 ) -> Row 219
+Compute MAJ in Array 0: ( C0, Row 27, Row 42 ) -> Row 42
+Compute MAJ in Array 0: ( C0, ! Row 15, Row 44 ) -> Row 220
+Compute MAJ in Array 0: ( C0, Row 16, Row 44 ) -> Row 221
+Compute MAJ in Array 0: ( C0, Row 21, Row 44 ) -> Row 222
+Compute MAJ in Array 0: ( C0, Row 44, Row 11 ) -> Row 223
+Compute MAJ in Array 0: ( C0, Row 22, Row 44 ) -> Row 224
+Compute MAJ in Array 0: ( C0, Row 14, Row 44 ) -> Row 225
+Compute MAJ in Array 0: ( C0, Row 24, Row 44 ) -> Row 226
+Compute MAJ in Array 0: ( C0, Row 25, Row 44 ) -> Row 227
+Compute MAJ in Array 0: ( C0, Row 12, Row 44 ) -> Row 228
+Compute MAJ in Array 0: ( C0, Row 27, Row 44 ) -> Row 44
+Compute MAJ in Array 0: ( C0, Row 27, Row 33 ) -> Row 33
+Compute MAJ in Array 0: ( C0, ! Row 15, Row 29 ) -> Row 229
+Compute MAJ in Array 0: ( C0, Row 16, Row 29 ) -> Row 230
+Compute MAJ in Array 0: ( C0, Row 21, Row 29 ) -> Row 231
+Compute MAJ in Array 0: ( C0, Row 29, Row 11 ) -> Row 232
+Compute MAJ in Array 0: ( C0, Row 22, Row 29 ) -> Row 233
+Compute MAJ in Array 0: ( C0, Row 14, Row 29 ) -> Row 234
+Compute MAJ in Array 0: ( C0, Row 24, Row 29 ) -> Row 235
+Compute MAJ in Array 0: ( C0, Row 12, Row 29 ) -> Row 236
+Compute MAJ in Array 0: ( C0, Row 27, Row 29 ) -> Row 237
+Compute MAJ in Array 0: ( C0, ! Row 15, Row 9 ) -> Row 238
+Compute MAJ in Array 0: ( C0, Row 16, Row 9 ) -> Row 239
+Compute MAJ in Array 0: ( C0, Row 21, Row 9 ) -> Row 240
+Compute MAJ in Array 0: ( C0, Row 9, Row 11 ) -> Row 241
+Compute MAJ in Array 0: ( C0, Row 22, Row 9 ) -> Row 242
+Compute MAJ in Array 0: ( C0, Row 14, Row 9 ) -> Row 243
+Compute MAJ in Array 0: ( C0, Row 24, Row 9 ) -> Row 244
+Compute MAJ in Array 0: ( C0, Row 25, Row 9 ) -> Row 245
+Compute MAJ in Array 0: ( C0, Row 12, Row 9 ) -> Row 246
+Compute MAJ in Array 0: ( C0, Row 27, Row 9 ) -> Row 9
+Compute MAJ in Array 0: ( C0, Row 25, Row 29 ) -> Row 29
+Compute MAJ in Array 0: ( C0, ! Row 15, Row 35 ) -> Row 247
+Compute MAJ in Array 0: ( C0, Row 16, Row 35 ) -> Row 248
+Compute MAJ in Array 0: ( C0, Row 21, Row 35 ) -> Row 249
+Compute MAJ in Array 0: ( C0, Row 35, Row 11 ) -> Row 250
+Compute MAJ in Array 0: ( C0, Row 22, Row 35 ) -> Row 251
+Compute MAJ in Array 0: ( C0, Row 14, Row 35 ) -> Row 252
+Compute MAJ in Array 0: ( C0, Row 24, Row 35 ) -> Row 253
+Compute MAJ in Array 0: ( C0, Row 25, Row 35 ) -> Row 254
+Compute MAJ in Array 0: ( C0, Row 12, Row 35 ) -> Row 255
+Compute MAJ in Array 0: ( C0, Row 27, Row 35 ) -> Row 35
+Copy Array 0 Row 8 -> Array 1 Row 0
+Compute MAJ in Array 0: ( C0, ! Row 15, Row 36 ) -> Row 8
+Copy Array 0 Row 8 -> Array 1 Row 1
+Compute MAJ in Array 0: ( C0, Row 16, Row 36 ) -> Row 8
+Copy Array 0 Row 8 -> Array 1 Row 2
+Compute MAJ in Array 0: ( C0, Row 21, Row 36 ) -> Row 8
+Copy Array 0 Row 8 -> Array 1 Row 3
+Compute MAJ in Array 0: ( C0, Row 36, Row 11 ) -> Row 8
+Copy Array 0 Row 8 -> Array 1 Row 4
+Compute MAJ in Array 0: ( C0, Row 22, Row 36 ) -> Row 8
+Copy Array 0 Row 8 -> Array 1 Row 5
+Compute MAJ in Array 0: ( C0, Row 14, Row 36 ) -> Row 8
+Copy Array 0 Row 8 -> Array 1 Row 6
+Compute MAJ in Array 0: ( C0, Row 24, Row 36 ) -> Row 8
+Copy Array 0 Row 8 -> Array 1 Row 7
+Compute MAJ in Array 0: ( C0, Row 25, Row 36 ) -> Row 8
+Copy Array 0 Row 8 -> Array 1 Row 8
+Compute MAJ in Array 0: ( C0, Row 12, Row 36 ) -> Row 8
+Compute MAJ in Array 0: ( C0, Row 27, Row 36 ) -> Row 36
+Compute MAJ in Array 0: ( C0, ! Row 15, Row 37 ) -> Row 15
+Compute MAJ in Array 0: ( C0, Row 16, Row 37 ) -> Row 16
+Compute MAJ in Array 0: ( C0, Row 21, Row 37 ) -> Row 21
+Compute MAJ in Array 0: ( C0, Row 37, Row 11 ) -> Row 11
+Compute MAJ in Array 0: ( C0, Row 22, Row 37 ) -> Row 22
+Compute MAJ in Array 0: ( C0, Row 14, Row 37 ) -> Row 14
+Compute MAJ in Array 0: ( C0, Row 24, Row 37 ) -> Row 24
+Compute MAJ in Array 0: ( C0, Row 25, Row 37 ) -> Row 25
+Compute MAJ in Array 0: ( C0, Row 12, Row 37 ) -> Row 12
+Compute MAJ in Array 0: ( C0, Row 27, Row 37 ) -> Row 27
+
+Finish:
+PO 0 in Array 0 Row 123
+PO 1 in Array 0 Row 45
+PO 2 in Array 0 Row 10
+PO 3 in Array 0 Row 124
+PO 4 in Array 0 Row 55
+PO 5 in Array 0 Row 125
+PO 6 in Array 0 Row 126
+PO 7 in Array 0 Row 127
+PO 8 in Array 0 Row 128
+PO 9 in Array 0 Row 129
+PO 10 in Array 0 Row 130
+PO 11 in Array 0 Row 131
+PO 12 in Array 0 Row 132
+PO 13 in Array 0 Row 133
+PO 14 in Array 0 Row 134
+PO 15 in Array 0 Row 135
+PO 16 in Array 0 Row 229
+PO 17 in Array 0 Row 56
+PO 18 in Array 0 Row 230
+PO 19 in Array 0 Row 231
+PO 20 in Array 0 Row 57
+PO 21 in Array 0 Row 232
+PO 22 in Array 0 Row 233
+PO 23 in Array 0 Row 234
+PO 24 in Array 0 Row 235
+PO 25 in Array 0 Row 29
+PO 26 in Array 0 Row 236
+PO 27 in Array 0 Row 136
+PO 28 in Array 0 Row 237
+PO 29 in Array 0 Row 137
+PO 30 in Array 0 Row 138
+PO 31 in Array 0 Row 139
+PO 32 in Array 0 Row 140
+PO 33 in Array 0 Row 32
+PO 34 in Array 0 Row 141
+PO 35 in Array 0 Row 142
+PO 36 in Array 0 Row 58
+PO 37 in Array 0 Row 143
+PO 38 in Array 0 Row 144
+PO 39 in Array 0 Row 145
+PO 40 in Array 0 Row 146
+PO 41 in Array 0 Row 147
+PO 42 in Array 0 Row 148
+PO 43 in Array 0 Row 149
+PO 44 in Array 0 Row 150
+PO 45 in Array 0 Row 151
+PO 46 in Array 0 Row 152
+PO 47 in Array 0 Row 31
+PO 48 in Array 0 Row 238
+PO 49 in Array 0 Row 59
+PO 50 in Array 0 Row 239
+PO 51 in Array 0 Row 240
+PO 52 in Array 0 Row 60
+PO 53 in Array 0 Row 241
+PO 54 in Array 0 Row 242
+PO 55 in Array 0 Row 243
+PO 56 in Array 0 Row 244
+PO 57 in Array 0 Row 245
+PO 58 in Array 0 Row 246
+PO 59 in Array 0 Row 153
+PO 60 in Array 0 Row 9
+PO 61 in Array 0 Row 154
+PO 62 in Array 0 Row 155
+PO 63 in Array 0 Row 156
+PO 64 in Array 0 Row 247
+PO 65 in Array 0 Row 61
+PO 66 in Array 0 Row 248
+PO 67 in Array 0 Row 249
+PO 68 in Array 0 Row 62
+PO 69 in Array 0 Row 250
+PO 70 in Array 0 Row 251
+PO 71 in Array 0 Row 252
+PO 72 in Array 0 Row 253
+PO 73 in Array 0 Row 254
+PO 74 in Array 0 Row 255
+PO 75 in Array 0 Row 157
+PO 76 in Array 0 Row 35
+PO 77 in Array 0 Row 158
+PO 78 in Array 0 Row 159
+PO 79 in Array 0 Row 160
+PO 80 in Array 1 Row 1
+PO 81 in Array 0 Row 122
+PO 82 in Array 1 Row 2
+PO 83 in Array 1 Row 3
+PO 84 in Array 0 Row 63
+PO 85 in Array 1 Row 4
+PO 86 in Array 1 Row 5
+PO 87 in Array 1 Row 6
+PO 88 in Array 1 Row 7
+PO 89 in Array 1 Row 8
+PO 90 in Array 0 Row 8
+PO 91 in Array 0 Row 161
+PO 92 in Array 0 Row 36
+PO 93 in Array 0 Row 162
+PO 94 in Array 0 Row 163
+PO 95 in Array 0 Row 164
+PO 96 in Array 0 Row 15
+PO 97 in Array 0 Row 64
+PO 98 in Array 0 Row 16
+PO 99 in Array 0 Row 21
+PO 100 in Array 0 Row 65
+PO 101 in Array 0 Row 11
+PO 102 in Array 0 Row 22
+PO 103 in Array 0 Row 14
+PO 104 in Array 0 Row 24
+PO 105 in Array 0 Row 25
+PO 106 in Array 0 Row 12
+PO 107 in Array 0 Row 165
+PO 108 in Array 0 Row 27
+PO 109 in Array 0 Row 166
+PO 110 in Array 0 Row 167
+PO 111 in Array 0 Row 168
+PO 112 in Array 0 Row 193
+PO 113 in Array 0 Row 66
+PO 114 in Array 0 Row 194
+PO 115 in Array 0 Row 195
+PO 116 in Array 0 Row 67
+PO 117 in Array 0 Row 196
+PO 118 in Array 0 Row 197
+PO 119 in Array 0 Row 198
+PO 120 in Array 0 Row 199
+PO 121 in Array 0 Row 200
+PO 122 in Array 0 Row 201
+PO 123 in Array 0 Row 169
+PO 124 in Array 0 Row 34
+PO 125 in Array 0 Row 170
+PO 126 in Array 0 Row 171
+PO 127 in Array 0 Row 172
+PO 128 in Array 0 ! Row 202
+PO 129 in Array 0 Row 40
+PO 130 in Array 0 Row 203
+PO 131 in Array 0 Row 204
+PO 132 in Array 0 Row 41
+PO 133 in Array 0 Row 205
+PO 134 in Array 0 Row 206
+PO 135 in Array 0 Row 207
+PO 136 in Array 0 Row 208
+PO 137 in Array 0 Row 209
+PO 138 in Array 0 Row 210
+PO 139 in Array 0 Row 173
+PO 140 in Array 0 Row 39
+PO 141 in Array 0 Row 174
+PO 142 in Array 0 Row 175
+PO 143 in Array 0 Row 176
+PO 144 in Array 0 Row 211
+PO 145 in Array 0 Row 43
+PO 146 in Array 0 Row 212
+PO 147 in Array 0 Row 213
+PO 148 in Array 0 Row 68
+PO 149 in Array 0 Row 214
+PO 150 in Array 0 Row 215
+PO 151 in Array 0 Row 216
+PO 152 in Array 0 Row 217
+PO 153 in Array 0 Row 218
+PO 154 in Array 0 Row 219
+PO 155 in Array 0 Row 177
+PO 156 in Array 0 Row 42
+PO 157 in Array 0 Row 178
+PO 158 in Array 0 Row 179
+PO 159 in Array 0 Row 180
+PO 160 in Array 0 Row 220
+PO 161 in Array 0 Row 69
+PO 162 in Array 0 Row 221
+PO 163 in Array 0 Row 222
+PO 164 in Array 0 Row 70
+PO 165 in Array 0 Row 223
+PO 166 in Array 0 Row 224
+PO 167 in Array 0 Row 225
+PO 168 in Array 0 Row 226
+PO 169 in Array 0 Row 227
+PO 170 in Array 0 Row 228
+PO 171 in Array 0 Row 71
+PO 172 in Array 0 Row 44
+PO 173 in Array 0 Row 181
+PO 174 in Array 0 Row 182
+PO 175 in Array 0 Row 183
+PO 176 in Array 0 Row 72
+PO 177 in Array 0 Row 73
+PO 178 in Array 0 Row 74
+PO 179 in Array 0 Row 75
+PO 180 in Array 0 Row 76
+PO 181 in Array 0 Row 77
+PO 182 in Array 0 Row 78
+PO 183 in Array 0 Row 79
+PO 184 in Array 0 Row 80
+PO 185 in Array 0 Row 81
+PO 186 in Array 0 Row 82
+PO 187 in Array 0 Row 83
+PO 188 in Array 0 Row 84
+PO 189 in Array 0 Row 85
+PO 190 in Array 0 Row 86
+PO 191 in Array 0 Row 38
+PO 192 in Array 0 Row 87
+PO 193 in Array 0 Row 88
+PO 194 in Array 0 Row 89
+PO 195 in Array 0 Row 90
+PO 196 in Array 0 Row 91
+PO 197 in Array 0 Row 92
+PO 198 in Array 0 Row 93
+PO 199 in Array 0 Row 94
+PO 200 in Array 0 Row 95
+PO 201 in Array 0 Row 96
+PO 202 in Array 0 Row 97
+PO 203 in Array 0 Row 98
+PO 204 in Array 0 Row 99
+PO 205 in Array 0 Row 100
+PO 206 in Array 0 Row 101
+PO 207 in Array 1 Row 0
+PO 208 in Array 0 Row 102
+PO 209 in Array 0 Row 103
+PO 210 in Array 0 Row 104
+PO 211 in Array 0 Row 105
+PO 212 in Array 0 Row 106
+PO 213 in Array 0 Row 107
+PO 214 in Array 0 Row 108
+PO 215 in Array 0 Row 109
+PO 216 in Array 0 Row 110
+PO 217 in Array 0 Row 28
+PO 218 in Array 0 Row 46
+PO 219 in Array 0 Row 47
+PO 220 in Array 0 Row 48
+PO 221 in Array 0 Row 49
+PO 222 in Array 0 Row 50
+PO 223 in Array 0 Row 51
+PO 224 in Array 0 Row 52
+PO 225 in Array 0 Row 111
+PO 226 in Array 0 Row 53
+PO 227 in Array 0 Row 54
+PO 228 in Array 0 Row 112
+PO 229 in Array 0 Row 13
+PO 230 in Array 0 Row 113
+PO 231 in Array 0 Row 114
+PO 232 in Array 0 Row 115
+PO 233 in Array 0 Row 116
+PO 234 in Array 0 Row 117
+PO 235 in Array 0 Row 118
+PO 236 in Array 0 Row 119
+PO 237 in Array 0 Row 120
+PO 238 in Array 0 Row 121
+PO 239 in Array 0 Row 30
+PO 240 in Array 0 Row 184
+PO 241 in Array 0 Row 20
+PO 242 in Array 0 Row 185
+PO 243 in Array 0 Row 186
+PO 244 in Array 0 Row 18
+PO 245 in Array 0 Row 187
+PO 246 in Array 0 Row 188
+PO 247 in Array 0 Row 189
+PO 248 in Array 0 Row 190
+PO 249 in Array 0 Row 191
+PO 250 in Array 0 Row 192
+PO 251 in Array 0 Row 19
+PO 252 in Array 0 Row 33
+PO 253 in Array 0 Row 23
+PO 254 in Array 0 Row 17
+PO 255 in Array 0 Row 26

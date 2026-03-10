@@ -1,0 +1,614 @@
+Init:
+PI 0 in Array 0 Row 0
+PI 1 in Array 0 Row 1
+PI 2 in Array 0 Row 2
+PI 3 in Array 0 Row 3
+PI 4 in Array 0 Row 4
+PI 5 in Array 0 Row 5
+PI 6 in Array 0 Row 6
+PI 7 in Array 0 Row 7
+PI 8 in Array 0 Row 8
+PI 9 in Array 0 Row 9
+PI 10 in Array 0 Row 10
+PI 11 in Array 0 Row 11
+PI 12 in Array 0 Row 12
+PI 13 in Array 0 Row 13
+PI 14 in Array 0 Row 14
+PI 15 in Array 0 Row 15
+PI 16 in Array 0 Row 16
+PI 17 in Array 0 Row 17
+PI 18 in Array 0 Row 18
+PI 19 in Array 0 Row 19
+PI 20 in Array 0 Row 20
+PI 21 in Array 0 Row 21
+PI 22 in Array 0 Row 22
+PI 23 in Array 0 Row 23
+PI 24 in Array 0 Row 24
+PI 25 in Array 0 Row 25
+PI 26 in Array 0 Row 26
+PI 27 in Array 0 Row 27
+PI 28 in Array 0 Row 28
+PI 29 in Array 0 Row 29
+PI 30 in Array 0 Row 30
+PI 31 in Array 0 Row 31
+PI 32 in Array 1 Row 0
+PI 33 in Array 1 Row 1
+PI 34 in Array 1 Row 2
+PI 35 in Array 1 Row 3
+PI 36 in Array 1 Row 4
+PI 37 in Array 1 Row 5
+PI 38 in Array 1 Row 6
+PI 39 in Array 1 Row 7
+PI 40 in Array 1 Row 8
+PI 41 in Array 1 Row 9
+PI 42 in Array 1 Row 10
+PI 43 in Array 1 Row 11
+PI 44 in Array 1 Row 12
+PI 45 in Array 1 Row 13
+PI 46 in Array 1 Row 14
+PI 47 in Array 1 Row 15
+PI 48 in Array 1 Row 16
+PI 49 in Array 1 Row 17
+PI 50 in Array 1 Row 18
+PI 51 in Array 1 Row 19
+PI 52 in Array 1 Row 20
+PI 53 in Array 1 Row 21
+PI 54 in Array 1 Row 22
+PI 55 in Array 1 Row 23
+PI 56 in Array 1 Row 24
+PI 57 in Array 1 Row 25
+PI 58 in Array 1 Row 26
+PI 59 in Array 1 Row 27
+PI 60 in Array 1 Row 28
+PI 61 in Array 1 Row 29
+PI 62 in Array 1 Row 30
+PI 63 in Array 1 Row 31
+PI 64 in Array 2 Row 0
+PI 65 in Array 2 Row 1
+PI 66 in Array 2 Row 2
+PI 67 in Array 2 Row 3
+PI 68 in Array 2 Row 4
+PI 69 in Array 2 Row 5
+PI 70 in Array 2 Row 6
+PI 71 in Array 2 Row 7
+PI 72 in Array 2 Row 8
+PI 73 in Array 2 Row 9
+PI 74 in Array 2 Row 10
+PI 75 in Array 2 Row 11
+PI 76 in Array 2 Row 12
+PI 77 in Array 2 Row 13
+PI 78 in Array 2 Row 14
+PI 79 in Array 2 Row 15
+PI 80 in Array 2 Row 16
+PI 81 in Array 2 Row 17
+PI 82 in Array 2 Row 18
+PI 83 in Array 2 Row 19
+PI 84 in Array 2 Row 20
+PI 85 in Array 2 Row 21
+PI 86 in Array 2 Row 22
+PI 87 in Array 2 Row 23
+PI 88 in Array 2 Row 24
+PI 89 in Array 2 Row 25
+PI 90 in Array 2 Row 26
+PI 91 in Array 2 Row 27
+PI 92 in Array 2 Row 28
+PI 93 in Array 2 Row 29
+PI 94 in Array 2 Row 30
+PI 95 in Array 2 Row 31
+PI 96 in Array 3 Row 0
+PI 97 in Array 3 Row 1
+PI 98 in Array 3 Row 2
+PI 99 in Array 3 Row 3
+PI 100 in Array 3 Row 4
+PI 101 in Array 3 Row 5
+PI 102 in Array 3 Row 6
+PI 103 in Array 3 Row 7
+PI 104 in Array 3 Row 8
+PI 105 in Array 3 Row 9
+PI 106 in Array 3 Row 10
+PI 107 in Array 3 Row 11
+PI 108 in Array 3 Row 12
+PI 109 in Array 3 Row 13
+PI 110 in Array 3 Row 14
+PI 111 in Array 3 Row 15
+PI 112 in Array 3 Row 16
+PI 113 in Array 3 Row 17
+PI 114 in Array 3 Row 18
+PI 115 in Array 3 Row 19
+PI 116 in Array 3 Row 20
+PI 117 in Array 3 Row 21
+PI 118 in Array 3 Row 22
+PI 119 in Array 3 Row 23
+PI 120 in Array 3 Row 24
+PI 121 in Array 3 Row 25
+PI 122 in Array 3 Row 26
+PI 123 in Array 3 Row 27
+PI 124 in Array 3 Row 28
+PI 125 in Array 3 Row 29
+PI 126 in Array 3 Row 30
+PI 127 in Array 3 Row 31
+PI 128 in Array 4 Row 0
+PI 129 in Array 4 Row 1
+PI 130 in Array 4 Row 2
+PI 131 in Array 4 Row 3
+PI 132 in Array 4 Row 4
+PI 133 in Array 4 Row 5
+PI 134 in Array 4 Row 6
+PI 135 in Array 4 Row 7
+PI 136 in Array 4 Row 8
+PI 137 in Array 4 Row 9
+PI 138 in Array 4 Row 10
+PI 139 in Array 4 Row 11
+PI 140 in Array 4 Row 12
+PI 141 in Array 4 Row 13
+PI 142 in Array 4 Row 14
+PI 143 in Array 4 Row 15
+PI 144 in Array 4 Row 16
+PI 145 in Array 4 Row 17
+PI 146 in Array 4 Row 18
+PI 147 in Array 4 Row 19
+PI 148 in Array 4 Row 20
+PI 149 in Array 4 Row 21
+PI 150 in Array 4 Row 22
+PI 151 in Array 4 Row 23
+PI 152 in Array 4 Row 24
+PI 153 in Array 4 Row 25
+PI 154 in Array 4 Row 26
+PI 155 in Array 4 Row 27
+PI 156 in Array 4 Row 28
+PI 157 in Array 4 Row 29
+PI 158 in Array 4 Row 30
+PI 159 in Array 4 Row 31
+PI 160 in Array 5 Row 0
+PI 161 in Array 5 Row 1
+PI 162 in Array 5 Row 2
+PI 163 in Array 5 Row 3
+PI 164 in Array 5 Row 4
+PI 165 in Array 5 Row 5
+PI 166 in Array 5 Row 6
+PI 167 in Array 5 Row 7
+PI 168 in Array 5 Row 8
+PI 169 in Array 5 Row 9
+PI 170 in Array 5 Row 10
+PI 171 in Array 5 Row 11
+PI 172 in Array 5 Row 12
+PI 173 in Array 5 Row 13
+PI 174 in Array 5 Row 14
+PI 175 in Array 5 Row 15
+PI 176 in Array 5 Row 16
+PI 177 in Array 5 Row 17
+PI 178 in Array 5 Row 18
+PI 179 in Array 5 Row 19
+PI 180 in Array 5 Row 20
+PI 181 in Array 5 Row 21
+PI 182 in Array 5 Row 22
+PI 183 in Array 5 Row 23
+PI 184 in Array 5 Row 24
+PI 185 in Array 5 Row 25
+PI 186 in Array 5 Row 26
+PI 187 in Array 5 Row 27
+PI 188 in Array 5 Row 28
+PI 189 in Array 5 Row 29
+PI 190 in Array 5 Row 30
+PI 191 in Array 5 Row 31
+PI 192 in Array 6 Row 0
+PI 193 in Array 6 Row 1
+PI 194 in Array 6 Row 2
+PI 195 in Array 6 Row 3
+PI 196 in Array 6 Row 4
+PI 197 in Array 6 Row 5
+PI 198 in Array 6 Row 6
+PI 199 in Array 6 Row 7
+PI 200 in Array 6 Row 8
+
+Compute:
+Compute MAJ in Array 6: ( C0, Row 6, Row 7 ) -> Row 9
+Compute MAJ in Array 6: ( C0, Row 4, Row 8 ) -> Row 10
+Compute MAJ in Array 6: ( C1, Row 9, Row 10 ) -> Row 9
+Copy Array 5 Row 26 -> Array 6 Row 10
+Copy Array 5 Row 27 -> Array 6 Row 11
+Compute MAJ in Array 6: ( C1, Row 10, Row 11 ) -> Row 10
+Copy Array 5 Row 28 -> Array 6 Row 11
+Copy Array 5 Row 29 -> Array 6 Row 12
+Compute MAJ in Array 6: ( C1, Row 11, Row 12 ) -> Row 11
+Compute MAJ in Array 6: ( C1, Row 10, Row 11 ) -> Row 10
+Compute MAJ in Array 6: ( C0, Row 3, Row 10 ) -> Row 10
+Copy Array 5 Row 30 -> Array 6 Row 11
+Copy Array 5 Row 31 -> Array 6 Row 12
+Compute MAJ in Array 6: ( C1, Row 11, Row 12 ) -> Row 11
+Compute MAJ in Array 6: ( C1, Row 0, Row 1 ) -> Row 12
+Compute MAJ in Array 6: ( C1, Row 11, Row 12 ) -> Row 11
+Compute MAJ in Array 6: ( C0, Row 2, Row 11 ) -> Row 12
+Compute MAJ in Array 6: ( C1, Row 10, Row 12 ) -> Row 10
+Compute MAJ in Array 6: ( C1, Row 9, Row 10 ) -> Row 9
+Copy Array 3 Row 0 -> Array 6 Row 10
+Copy Array 3 Row 1 -> Array 6 Row 12
+Compute MAJ in Array 6: ( C1, Row 10, Row 12 ) -> Row 10
+Copy Array 3 Row 2 -> Array 6 Row 12
+Copy Array 3 Row 3 -> Array 6 Row 13
+Compute MAJ in Array 6: ( C1, Row 12, Row 13 ) -> Row 12
+Compute MAJ in Array 6: ( C1, Row 10, Row 12 ) -> Row 10
+Copy Array 3 Row 4 -> Array 6 Row 12
+Copy Array 3 Row 5 -> Array 6 Row 13
+Compute MAJ in Array 6: ( C1, Row 12, Row 13 ) -> Row 12
+Copy Array 3 Row 6 -> Array 6 Row 13
+Copy Array 3 Row 7 -> Array 6 Row 14
+Compute MAJ in Array 6: ( C1, Row 13, Row 14 ) -> Row 13
+Compute MAJ in Array 6: ( C1, Row 12, Row 13 ) -> Row 12
+Compute MAJ in Array 6: ( C1, Row 10, Row 12 ) -> Row 10
+Copy Array 3 Row 8 -> Array 6 Row 12
+Copy Array 3 Row 9 -> Array 6 Row 13
+Compute MAJ in Array 6: ( C1, Row 12, Row 13 ) -> Row 12
+Copy Array 3 Row 10 -> Array 6 Row 13
+Copy Array 3 Row 11 -> Array 6 Row 14
+Compute MAJ in Array 6: ( C1, Row 13, Row 14 ) -> Row 13
+Compute MAJ in Array 6: ( C1, Row 12, Row 13 ) -> Row 12
+Copy Array 3 Row 12 -> Array 6 Row 13
+Copy Array 3 Row 13 -> Array 6 Row 14
+Compute MAJ in Array 6: ( C1, Row 13, Row 14 ) -> Row 13
+Copy Array 3 Row 14 -> Array 6 Row 14
+Copy Array 3 Row 15 -> Array 6 Row 15
+Compute MAJ in Array 6: ( C1, Row 14, Row 15 ) -> Row 14
+Compute MAJ in Array 6: ( C1, Row 13, Row 14 ) -> Row 13
+Compute MAJ in Array 6: ( C1, Row 12, Row 13 ) -> Row 12
+Compute MAJ in Array 6: ( C1, Row 10, Row 12 ) -> Row 10
+Copy Array 3 Row 16 -> Array 6 Row 12
+Copy Array 3 Row 17 -> Array 6 Row 13
+Compute MAJ in Array 6: ( C1, Row 12, Row 13 ) -> Row 12
+Copy Array 3 Row 18 -> Array 6 Row 13
+Copy Array 3 Row 19 -> Array 6 Row 14
+Compute MAJ in Array 6: ( C1, Row 13, Row 14 ) -> Row 13
+Compute MAJ in Array 6: ( C1, Row 12, Row 13 ) -> Row 12
+Copy Array 3 Row 20 -> Array 6 Row 13
+Copy Array 3 Row 21 -> Array 6 Row 14
+Compute MAJ in Array 6: ( C1, Row 13, Row 14 ) -> Row 13
+Copy Array 3 Row 22 -> Array 6 Row 14
+Copy Array 3 Row 23 -> Array 6 Row 15
+Compute MAJ in Array 6: ( C1, Row 14, Row 15 ) -> Row 14
+Compute MAJ in Array 6: ( C1, Row 13, Row 14 ) -> Row 13
+Compute MAJ in Array 6: ( C1, Row 12, Row 13 ) -> Row 12
+Copy Array 3 Row 24 -> Array 6 Row 13
+Copy Array 3 Row 25 -> Array 6 Row 14
+Compute MAJ in Array 6: ( C1, Row 13, Row 14 ) -> Row 13
+Copy Array 3 Row 26 -> Array 6 Row 14
+Copy Array 3 Row 27 -> Array 6 Row 15
+Compute MAJ in Array 6: ( C1, Row 14, Row 15 ) -> Row 14
+Compute MAJ in Array 6: ( C1, Row 13, Row 14 ) -> Row 13
+Copy Array 3 Row 28 -> Array 6 Row 14
+Copy Array 3 Row 29 -> Array 6 Row 15
+Compute MAJ in Array 6: ( C1, Row 14, Row 15 ) -> Row 14
+Copy Array 3 Row 30 -> Array 6 Row 15
+Copy Array 3 Row 31 -> Array 6 Row 16
+Compute MAJ in Array 6: ( C1, Row 15, Row 16 ) -> Row 15
+Compute MAJ in Array 6: ( C1, Row 14, Row 15 ) -> Row 14
+Compute MAJ in Array 6: ( C1, Row 13, Row 14 ) -> Row 13
+Compute MAJ in Array 6: ( C1, Row 12, Row 13 ) -> Row 12
+Compute MAJ in Array 6: ( C1, Row 10, Row 12 ) -> Row 10
+Copy Array 4 Row 2 -> Array 6 Row 12
+Compute MAJ in Array 6: ( C0, Row 12, Row 10 ) -> Row 10
+Copy Array 4 Row 3 -> Array 6 Row 13
+Compute MAJ in Array 6: ( C0, Row 13, ! Row 10 ) -> Row 13
+Copy Array 4 Row 0 -> Array 6 Row 14
+Compute MAJ in Array 6: ( Row 14, Row 10, Row 13 ) -> Row 10
+Copy Array 0 Row 0 -> Array 6 Row 13
+Copy Array 0 Row 1 -> Array 6 Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Copy Array 0 Row 2 -> Array 6 Row 15
+Copy Array 0 Row 3 -> Array 6 Row 16
+Compute MAJ in Array 6: ( C1, Row 15, Row 16 ) -> Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Copy Array 0 Row 4 -> Array 6 Row 15
+Copy Array 0 Row 5 -> Array 6 Row 16
+Compute MAJ in Array 6: ( C1, Row 15, Row 16 ) -> Row 15
+Copy Array 0 Row 6 -> Array 6 Row 16
+Copy Array 0 Row 7 -> Array 6 Row 17
+Compute MAJ in Array 6: ( C1, Row 16, Row 17 ) -> Row 16
+Compute MAJ in Array 6: ( C1, Row 15, Row 16 ) -> Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Copy Array 0 Row 8 -> Array 6 Row 15
+Copy Array 0 Row 9 -> Array 6 Row 16
+Compute MAJ in Array 6: ( C1, Row 15, Row 16 ) -> Row 15
+Copy Array 0 Row 10 -> Array 6 Row 16
+Copy Array 0 Row 11 -> Array 6 Row 17
+Compute MAJ in Array 6: ( C1, Row 16, Row 17 ) -> Row 16
+Compute MAJ in Array 6: ( C1, Row 15, Row 16 ) -> Row 15
+Copy Array 0 Row 12 -> Array 6 Row 16
+Copy Array 0 Row 13 -> Array 6 Row 17
+Compute MAJ in Array 6: ( C1, Row 16, Row 17 ) -> Row 16
+Copy Array 0 Row 14 -> Array 6 Row 17
+Copy Array 0 Row 15 -> Array 6 Row 18
+Compute MAJ in Array 6: ( C1, Row 17, Row 18 ) -> Row 17
+Compute MAJ in Array 6: ( C1, Row 16, Row 17 ) -> Row 16
+Compute MAJ in Array 6: ( C1, Row 15, Row 16 ) -> Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Copy Array 0 Row 16 -> Array 6 Row 15
+Copy Array 0 Row 17 -> Array 6 Row 16
+Compute MAJ in Array 6: ( C1, Row 15, Row 16 ) -> Row 15
+Copy Array 0 Row 18 -> Array 6 Row 16
+Copy Array 0 Row 19 -> Array 6 Row 17
+Compute MAJ in Array 6: ( C1, Row 16, Row 17 ) -> Row 16
+Compute MAJ in Array 6: ( C1, Row 15, Row 16 ) -> Row 15
+Copy Array 0 Row 20 -> Array 6 Row 16
+Copy Array 0 Row 21 -> Array 6 Row 17
+Compute MAJ in Array 6: ( C1, Row 16, Row 17 ) -> Row 16
+Copy Array 0 Row 22 -> Array 6 Row 17
+Copy Array 0 Row 23 -> Array 6 Row 18
+Compute MAJ in Array 6: ( C1, Row 17, Row 18 ) -> Row 17
+Compute MAJ in Array 6: ( C1, Row 16, Row 17 ) -> Row 16
+Compute MAJ in Array 6: ( C1, Row 15, Row 16 ) -> Row 15
+Copy Array 0 Row 24 -> Array 6 Row 16
+Copy Array 0 Row 25 -> Array 6 Row 17
+Compute MAJ in Array 6: ( C1, Row 16, Row 17 ) -> Row 16
+Copy Array 0 Row 26 -> Array 6 Row 17
+Copy Array 0 Row 27 -> Array 6 Row 18
+Compute MAJ in Array 6: ( C1, Row 17, Row 18 ) -> Row 17
+Compute MAJ in Array 6: ( C1, Row 16, Row 17 ) -> Row 16
+Copy Array 0 Row 28 -> Array 6 Row 17
+Copy Array 0 Row 29 -> Array 6 Row 18
+Compute MAJ in Array 6: ( C1, Row 17, Row 18 ) -> Row 17
+Copy Array 0 Row 30 -> Array 6 Row 18
+Copy Array 0 Row 31 -> Array 6 Row 19
+Compute MAJ in Array 6: ( C1, Row 18, Row 19 ) -> Row 18
+Compute MAJ in Array 6: ( C1, Row 17, Row 18 ) -> Row 17
+Compute MAJ in Array 6: ( C1, Row 16, Row 17 ) -> Row 16
+Compute MAJ in Array 6: ( C1, Row 15, Row 16 ) -> Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Compute MAJ in Array 6: ( C0, ! Row 14, Row 12 ) -> Row 15
+Compute MAJ in Array 6: ( C0, Row 13, Row 15 ) -> Row 13
+Copy Array 4 Row 20 -> Array 6 Row 15
+Copy Array 4 Row 21 -> Array 6 Row 16
+Compute MAJ in Array 6: ( C1, Row 15, Row 16 ) -> Row 15
+Copy Array 4 Row 22 -> Array 6 Row 16
+Copy Array 4 Row 23 -> Array 6 Row 17
+Compute MAJ in Array 6: ( C1, Row 16, Row 17 ) -> Row 16
+Compute MAJ in Array 6: ( C1, Row 15, Row 16 ) -> Row 15
+Copy Array 4 Row 24 -> Array 6 Row 16
+Copy Array 4 Row 25 -> Array 6 Row 17
+Compute MAJ in Array 6: ( C1, Row 16, Row 17 ) -> Row 16
+Copy Array 4 Row 26 -> Array 6 Row 17
+Copy Array 4 Row 27 -> Array 6 Row 18
+Compute MAJ in Array 6: ( C1, Row 17, Row 18 ) -> Row 17
+Compute MAJ in Array 6: ( C1, Row 16, Row 17 ) -> Row 16
+Compute MAJ in Array 6: ( C1, Row 15, Row 16 ) -> Row 15
+Copy Array 4 Row 28 -> Array 6 Row 16
+Copy Array 4 Row 29 -> Array 6 Row 17
+Compute MAJ in Array 6: ( C1, Row 16, Row 17 ) -> Row 16
+Copy Array 4 Row 30 -> Array 6 Row 17
+Copy Array 4 Row 31 -> Array 6 Row 18
+Compute MAJ in Array 6: ( C1, Row 17, Row 18 ) -> Row 17
+Compute MAJ in Array 6: ( C1, Row 16, Row 17 ) -> Row 16
+Copy Array 5 Row 0 -> Array 6 Row 17
+Copy Array 5 Row 1 -> Array 6 Row 18
+Compute MAJ in Array 6: ( C1, Row 17, Row 18 ) -> Row 17
+Copy Array 5 Row 2 -> Array 6 Row 18
+Copy Array 5 Row 3 -> Array 6 Row 19
+Compute MAJ in Array 6: ( C1, Row 18, Row 19 ) -> Row 18
+Compute MAJ in Array 6: ( C1, Row 17, Row 18 ) -> Row 17
+Compute MAJ in Array 6: ( C1, Row 16, Row 17 ) -> Row 16
+Compute MAJ in Array 6: ( C1, Row 15, Row 16 ) -> Row 15
+Copy Array 5 Row 21 -> Array 6 Row 16
+Compute MAJ in Array 6: ( C0, Row 16, Row 15 ) -> Row 15
+Copy Array 5 Row 4 -> Array 6 Row 17
+Copy Array 5 Row 5 -> Array 6 Row 18
+Compute MAJ in Array 6: ( C1, Row 17, Row 18 ) -> Row 17
+Copy Array 5 Row 6 -> Array 6 Row 18
+Copy Array 5 Row 7 -> Array 6 Row 19
+Compute MAJ in Array 6: ( C1, Row 18, Row 19 ) -> Row 18
+Compute MAJ in Array 6: ( C1, Row 17, Row 18 ) -> Row 17
+Copy Array 5 Row 8 -> Array 6 Row 18
+Copy Array 5 Row 9 -> Array 6 Row 19
+Compute MAJ in Array 6: ( C1, Row 18, Row 19 ) -> Row 18
+Copy Array 5 Row 10 -> Array 6 Row 19
+Copy Array 5 Row 11 -> Array 6 Row 20
+Compute MAJ in Array 6: ( C1, Row 19, Row 20 ) -> Row 19
+Compute MAJ in Array 6: ( C1, Row 18, Row 19 ) -> Row 18
+Compute MAJ in Array 6: ( C1, Row 17, Row 18 ) -> Row 17
+Copy Array 5 Row 12 -> Array 6 Row 18
+Copy Array 5 Row 13 -> Array 6 Row 19
+Compute MAJ in Array 6: ( C1, Row 18, Row 19 ) -> Row 18
+Copy Array 5 Row 14 -> Array 6 Row 19
+Copy Array 5 Row 15 -> Array 6 Row 20
+Compute MAJ in Array 6: ( C1, Row 19, Row 20 ) -> Row 19
+Compute MAJ in Array 6: ( C1, Row 18, Row 19 ) -> Row 18
+Copy Array 5 Row 16 -> Array 6 Row 19
+Copy Array 5 Row 17 -> Array 6 Row 20
+Compute MAJ in Array 6: ( C1, Row 19, Row 20 ) -> Row 19
+Copy Array 5 Row 18 -> Array 6 Row 20
+Copy Array 5 Row 19 -> Array 6 Row 21
+Compute MAJ in Array 6: ( C1, Row 20, Row 21 ) -> Row 20
+Compute MAJ in Array 6: ( C1, Row 19, Row 20 ) -> Row 19
+Compute MAJ in Array 6: ( C1, Row 18, Row 19 ) -> Row 18
+Compute MAJ in Array 6: ( C1, Row 17, Row 18 ) -> Row 17
+Copy Array 5 Row 20 -> Array 6 Row 18
+Compute MAJ in Array 6: ( C0, Row 18, Row 17 ) -> Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Compute MAJ in Array 6: ( C1, Row 10, Row 13 ) -> Row 10
+Compute MAJ in Array 6: ( C1, Row 9, Row 10 ) -> Row 9
+Copy Array 2 Row 0 -> Array 6 Row 10
+Copy Array 2 Row 1 -> Array 6 Row 13
+Compute MAJ in Array 6: ( C1, Row 10, Row 13 ) -> Row 10
+Copy Array 2 Row 2 -> Array 6 Row 13
+Copy Array 2 Row 3 -> Array 6 Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Compute MAJ in Array 6: ( C1, Row 10, Row 13 ) -> Row 10
+Copy Array 2 Row 4 -> Array 6 Row 13
+Copy Array 2 Row 5 -> Array 6 Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Copy Array 2 Row 6 -> Array 6 Row 15
+Copy Array 2 Row 7 -> Array 6 Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Compute MAJ in Array 6: ( C1, Row 10, Row 13 ) -> Row 10
+Copy Array 2 Row 8 -> Array 6 Row 13
+Copy Array 2 Row 9 -> Array 6 Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Copy Array 2 Row 10 -> Array 6 Row 15
+Copy Array 2 Row 11 -> Array 6 Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Copy Array 2 Row 12 -> Array 6 Row 15
+Copy Array 2 Row 13 -> Array 6 Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Copy Array 2 Row 14 -> Array 6 Row 19
+Copy Array 2 Row 15 -> Array 6 Row 20
+Compute MAJ in Array 6: ( C1, Row 19, Row 20 ) -> Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Compute MAJ in Array 6: ( C1, Row 10, Row 13 ) -> Row 10
+Copy Array 2 Row 16 -> Array 6 Row 13
+Copy Array 2 Row 17 -> Array 6 Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Copy Array 2 Row 18 -> Array 6 Row 15
+Copy Array 2 Row 19 -> Array 6 Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Copy Array 2 Row 20 -> Array 6 Row 15
+Copy Array 2 Row 21 -> Array 6 Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Copy Array 2 Row 22 -> Array 6 Row 19
+Copy Array 2 Row 23 -> Array 6 Row 20
+Compute MAJ in Array 6: ( C1, Row 19, Row 20 ) -> Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Copy Array 2 Row 24 -> Array 6 Row 15
+Copy Array 2 Row 25 -> Array 6 Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Copy Array 2 Row 26 -> Array 6 Row 19
+Copy Array 2 Row 27 -> Array 6 Row 20
+Compute MAJ in Array 6: ( C1, Row 19, Row 20 ) -> Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Copy Array 2 Row 28 -> Array 6 Row 19
+Copy Array 2 Row 29 -> Array 6 Row 20
+Compute MAJ in Array 6: ( C1, Row 19, Row 20 ) -> Row 19
+Copy Array 2 Row 30 -> Array 6 Row 20
+Copy Array 2 Row 31 -> Array 6 Row 21
+Compute MAJ in Array 6: ( C1, Row 20, Row 21 ) -> Row 20
+Compute MAJ in Array 6: ( C1, Row 19, Row 20 ) -> Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Compute MAJ in Array 6: ( C1, Row 10, Row 13 ) -> Row 10
+Compute MAJ in Array 6: ( C0, Row 14, Row 12 ) -> Row 13
+Compute MAJ in Array 6: ( C0, Row 10, Row 13 ) -> Row 10
+Copy Array 1 Row 0 -> Array 6 Row 13
+Copy Array 1 Row 1 -> Array 6 Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Copy Array 1 Row 2 -> Array 6 Row 15
+Copy Array 1 Row 3 -> Array 6 Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Copy Array 1 Row 4 -> Array 6 Row 15
+Copy Array 1 Row 5 -> Array 6 Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Copy Array 1 Row 6 -> Array 6 Row 19
+Copy Array 1 Row 7 -> Array 6 Row 20
+Compute MAJ in Array 6: ( C1, Row 19, Row 20 ) -> Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Copy Array 1 Row 8 -> Array 6 Row 15
+Copy Array 1 Row 9 -> Array 6 Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Copy Array 1 Row 10 -> Array 6 Row 19
+Copy Array 1 Row 11 -> Array 6 Row 20
+Compute MAJ in Array 6: ( C1, Row 19, Row 20 ) -> Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Copy Array 1 Row 12 -> Array 6 Row 19
+Copy Array 1 Row 13 -> Array 6 Row 20
+Compute MAJ in Array 6: ( C1, Row 19, Row 20 ) -> Row 19
+Copy Array 1 Row 14 -> Array 6 Row 20
+Copy Array 1 Row 15 -> Array 6 Row 21
+Compute MAJ in Array 6: ( C1, Row 20, Row 21 ) -> Row 20
+Compute MAJ in Array 6: ( C1, Row 19, Row 20 ) -> Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Copy Array 1 Row 16 -> Array 6 Row 15
+Copy Array 1 Row 17 -> Array 6 Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Copy Array 1 Row 18 -> Array 6 Row 19
+Copy Array 1 Row 19 -> Array 6 Row 20
+Compute MAJ in Array 6: ( C1, Row 19, Row 20 ) -> Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Copy Array 1 Row 20 -> Array 6 Row 19
+Copy Array 1 Row 21 -> Array 6 Row 20
+Compute MAJ in Array 6: ( C1, Row 19, Row 20 ) -> Row 19
+Copy Array 1 Row 22 -> Array 6 Row 20
+Copy Array 1 Row 23 -> Array 6 Row 21
+Compute MAJ in Array 6: ( C1, Row 20, Row 21 ) -> Row 20
+Compute MAJ in Array 6: ( C1, Row 19, Row 20 ) -> Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Copy Array 1 Row 24 -> Array 6 Row 19
+Copy Array 1 Row 25 -> Array 6 Row 20
+Compute MAJ in Array 6: ( C1, Row 19, Row 20 ) -> Row 19
+Copy Array 1 Row 26 -> Array 6 Row 20
+Copy Array 1 Row 27 -> Array 6 Row 21
+Compute MAJ in Array 6: ( C1, Row 20, Row 21 ) -> Row 20
+Compute MAJ in Array 6: ( C1, Row 19, Row 20 ) -> Row 19
+Copy Array 1 Row 28 -> Array 6 Row 20
+Copy Array 1 Row 29 -> Array 6 Row 21
+Compute MAJ in Array 6: ( C1, Row 20, Row 21 ) -> Row 20
+Copy Array 1 Row 30 -> Array 6 Row 21
+Copy Array 1 Row 31 -> Array 6 Row 22
+Compute MAJ in Array 6: ( C1, Row 21, Row 22 ) -> Row 21
+Compute MAJ in Array 6: ( C1, Row 20, Row 21 ) -> Row 20
+Compute MAJ in Array 6: ( C1, Row 19, Row 20 ) -> Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Compute MAJ in Array 6: ( C0, Row 12, Row 13 ) -> Row 12
+Copy Array 4 Row 1 -> Array 6 Row 13
+Compute MAJ in Array 6: ( C0, Row 13, ! Row 12 ) -> Row 13
+Compute MAJ in Array 6: ( ! Row 14, Row 12, Row 13 ) -> Row 14
+Copy Array 4 Row 4 -> Array 6 Row 12
+Copy Array 4 Row 5 -> Array 6 Row 13
+Compute MAJ in Array 6: ( C1, Row 12, Row 13 ) -> Row 12
+Copy Array 4 Row 6 -> Array 6 Row 13
+Copy Array 4 Row 7 -> Array 6 Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Compute MAJ in Array 6: ( C1, Row 12, Row 13 ) -> Row 12
+Copy Array 4 Row 8 -> Array 6 Row 13
+Copy Array 4 Row 9 -> Array 6 Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Copy Array 4 Row 10 -> Array 6 Row 15
+Copy Array 4 Row 11 -> Array 6 Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Compute MAJ in Array 6: ( C1, Row 12, Row 13 ) -> Row 12
+Copy Array 4 Row 12 -> Array 6 Row 13
+Copy Array 4 Row 13 -> Array 6 Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Copy Array 4 Row 14 -> Array 6 Row 15
+Copy Array 4 Row 15 -> Array 6 Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Copy Array 4 Row 16 -> Array 6 Row 15
+Copy Array 4 Row 17 -> Array 6 Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Copy Array 4 Row 18 -> Array 6 Row 19
+Copy Array 4 Row 19 -> Array 6 Row 20
+Compute MAJ in Array 6: ( C1, Row 19, Row 20 ) -> Row 19
+Compute MAJ in Array 6: ( C1, Row 15, Row 19 ) -> Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Compute MAJ in Array 6: ( C1, Row 12, Row 13 ) -> Row 12
+Compute MAJ in Array 6: ( C0, Row 18, Row 12 ) -> Row 18
+Compute MAJ in Array 6: ( C0, Row 17, ! Row 18 ) -> Row 17
+Compute MAJ in Array 6: ( Row 16, Row 18, Row 17 ) -> Row 16
+Compute MAJ in Array 6: ( Row 10, ! Row 14, Row 16 ) -> Row 10
+Copy Array 5 Row 22 -> Array 6 Row 12
+Copy Array 5 Row 23 -> Array 6 Row 13
+Compute MAJ in Array 6: ( C1, Row 12, Row 13 ) -> Row 12
+Copy Array 5 Row 24 -> Array 6 Row 13
+Copy Array 5 Row 25 -> Array 6 Row 15
+Compute MAJ in Array 6: ( C1, Row 13, Row 15 ) -> Row 13
+Compute MAJ in Array 6: ( C1, Row 12, Row 13 ) -> Row 12
+Compute MAJ in Array 6: ( C0, Row 2, Row 12 ) -> Row 12
+Compute MAJ in Array 6: ( C0, Row 11, ! Row 12 ) -> Row 11
+Compute MAJ in Array 6: ( Row 3, Row 12, Row 11 ) -> Row 12
+Compute MAJ in Array 6: ( C0, Row 4, Row 5 ) -> Row 11
+Compute MAJ in Array 6: ( C0, Row 8, ! Row 11 ) -> Row 13
+Compute MAJ in Array 6: ( Row 6, Row 11, Row 13 ) -> Row 11
+Compute MAJ in Array 6: ( C1, Row 12, Row 11 ) -> Row 12
+Compute MAJ in Array 6: ( C1, Row 14, Row 12 ) -> Row 14
+Compute MAJ in Array 6: ( C1, Row 10, Row 14 ) -> Row 10
+Compute MAJ in Array 6: ( C1, Row 9, Row 10 ) -> Row 9
+
+Finish:
+PO 0 in Array 6 Row 9

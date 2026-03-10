@@ -1,0 +1,983 @@
+Init:
+PI 0 in Array 0 Row 0
+PI 1 in Array 0 Row 1
+PI 2 in Array 0 Row 2
+PI 3 in Array 0 Row 3
+PI 4 in Array 0 Row 4
+PI 5 in Array 0 Row 5
+PI 6 in Array 0 Row 6
+PI 7 in Array 0 Row 7
+PI 8 in Array 0 Row 8
+PI 9 in Array 0 Row 9
+PI 10 in Array 0 Row 10
+PI 11 in Array 0 Row 11
+PI 12 in Array 0 Row 12
+PI 13 in Array 0 Row 13
+PI 14 in Array 0 Row 14
+PI 15 in Array 0 Row 15
+PI 16 in Array 0 Row 16
+PI 17 in Array 0 Row 17
+PI 18 in Array 0 Row 18
+PI 19 in Array 0 Row 19
+PI 20 in Array 0 Row 20
+PI 21 in Array 0 Row 21
+PI 22 in Array 0 Row 22
+PI 23 in Array 0 Row 23
+PI 24 in Array 0 Row 24
+PI 25 in Array 0 Row 25
+PI 26 in Array 0 Row 26
+PI 27 in Array 0 Row 27
+PI 28 in Array 0 Row 28
+PI 29 in Array 0 Row 29
+PI 30 in Array 0 Row 30
+PI 31 in Array 0 Row 31
+
+Compute:
+Compute MAJ in Array 0: ( C0, Row 0, Row 1 ) -> Row 32
+Compute MAJ in Array 0: ( C0, Row 1, Row 7 ) -> Row 33
+Compute MAJ in Array 0: ( C0, Row 2, Row 7 ) -> Row 34
+Compute MAJ in Array 0: ( C0, Row 3, Row 7 ) -> Row 35
+Compute MAJ in Array 0: ( C0, Row 4, Row 7 ) -> Row 36
+Compute MAJ in Array 0: ( C0, Row 5, Row 7 ) -> Row 37
+Compute MAJ in Array 0: ( C0, Row 0, Row 6 ) -> Row 38
+Compute MAJ in Array 0: ( C0, Row 37, Row 38 ) -> Row 39
+Compute MAJ in Array 0: ( C0, Row 0, Row 5 ) -> Row 40
+Compute MAJ in Array 0: ( C0, Row 10, Row 19 ) -> Row 41
+Compute MAJ in Array 0: ( Row 36, Row 39, Row 40 ) -> Row 42
+Compute MAJ in Array 0: ( C0, Row 0, Row 4 ) -> Row 43
+Compute MAJ in Array 0: ( Row 35, Row 42, Row 43 ) -> Row 44
+Compute MAJ in Array 0: ( C0, Row 0, Row 3 ) -> Row 45
+Compute MAJ in Array 0: ( Row 34, Row 44, Row 45 ) -> Row 46
+Compute MAJ in Array 0: ( C0, Row 0, Row 2 ) -> Row 47
+Compute MAJ in Array 0: ( Row 33, Row 46, Row 47 ) -> Row 48
+Compute MAJ in Array 0: ( C0, Row 7, Row 8 ) -> Row 49
+Compute XOR in Array 0: ( Row 49, Row 48, Row 32 ) -> Row 50
+Compute MAJ in Array 0: ( C0, Row 8, Row 9 ) -> Row 51
+Compute MAJ in Array 0: ( C0, Row 1, Row 9 ) -> Row 52
+Compute MAJ in Array 0: ( C0, Row 2, Row 9 ) -> Row 53
+Compute MAJ in Array 0: ( C0, Row 3, Row 9 ) -> Row 54
+Compute MAJ in Array 0: ( C0, Row 4, Row 9 ) -> Row 55
+Compute MAJ in Array 0: ( C0, Row 5, Row 9 ) -> Row 56
+Compute MAJ in Array 0: ( C0, Row 6, Row 7 ) -> Row 57
+Compute MAJ in Array 0: ( C0, Row 56, Row 57 ) -> Row 58
+Compute XOR in Array 0: ( C0, Row 38, Row 37 ) -> Row 37
+Compute MAJ in Array 0: ( Row 55, Row 58, Row 37 ) -> Row 38
+Compute XOR in Array 0: ( Row 40, Row 39, Row 36 ) -> Row 36
+Compute MAJ in Array 0: ( Row 54, Row 38, Row 36 ) -> Row 39
+Compute XOR in Array 0: ( Row 43, Row 42, Row 35 ) -> Row 35
+Compute MAJ in Array 0: ( Row 53, Row 39, Row 35 ) -> Row 40
+Compute XOR in Array 0: ( Row 45, Row 44, Row 34 ) -> Row 34
+Compute MAJ in Array 0: ( Row 52, Row 40, Row 34 ) -> Row 42
+Compute XOR in Array 0: ( Row 47, Row 46, Row 33 ) -> Row 33
+Compute MAJ in Array 0: ( Row 51, Row 42, Row 33 ) -> Row 43
+Compute MAJ in Array 0: ( C0, Row 9, Row 10 ) -> Row 44
+Compute XOR in Array 0: ( Row 44, Row 43, Row 50 ) -> Row 45
+Compute MAJ in Array 0: ( C0, Row 10, Row 11 ) -> Row 46
+Compute MAJ in Array 0: ( C0, Row 8, Row 11 ) -> Row 47
+Compute MAJ in Array 0: ( C0, Row 1, Row 11 ) -> Row 59
+Compute MAJ in Array 0: ( C0, Row 2, Row 11 ) -> Row 60
+Compute MAJ in Array 0: ( C0, Row 3, Row 11 ) -> Row 61
+Compute MAJ in Array 0: ( C0, Row 4, Row 11 ) -> Row 62
+Compute MAJ in Array 0: ( C0, Row 5, Row 11 ) -> Row 63
+Copy Array 0 Row 41 -> Array 1 Row 0
+Compute MAJ in Array 0: ( C0, Row 6, Row 9 ) -> Row 41
+Copy Array 0 Row 45 -> Array 1 Row 1
+Compute MAJ in Array 0: ( C0, Row 63, Row 41 ) -> Row 45
+Compute XOR in Array 0: ( C0, Row 57, Row 56 ) -> Row 56
+Compute MAJ in Array 0: ( Row 62, Row 45, Row 56 ) -> Row 57
+Compute XOR in Array 0: ( Row 37, Row 58, Row 55 ) -> Row 55
+Compute MAJ in Array 0: ( Row 61, Row 57, Row 55 ) -> Row 37
+Compute XOR in Array 0: ( Row 36, Row 38, Row 54 ) -> Row 54
+Compute MAJ in Array 0: ( Row 60, Row 37, Row 54 ) -> Row 36
+Compute XOR in Array 0: ( Row 35, Row 39, Row 53 ) -> Row 53
+Compute MAJ in Array 0: ( Row 59, Row 36, Row 53 ) -> Row 35
+Compute XOR in Array 0: ( Row 34, Row 40, Row 52 ) -> Row 52
+Compute MAJ in Array 0: ( Row 47, Row 35, Row 52 ) -> Row 34
+Compute XOR in Array 0: ( Row 33, Row 42, Row 51 ) -> Row 51
+Compute MAJ in Array 0: ( Row 46, Row 34, Row 51 ) -> Row 33
+Compute MAJ in Array 0: ( C0, Row 11, Row 12 ) -> Row 38
+Copy Array 1 Row 1 -> Array 0 Row 39
+Compute XOR in Array 0: ( Row 38, Row 33, Row 39 ) -> Row 40
+Compute MAJ in Array 0: ( C0, Row 12, Row 13 ) -> Row 42
+Compute MAJ in Array 0: ( C0, Row 10, Row 13 ) -> Row 58
+Compute MAJ in Array 0: ( C0, Row 8, Row 13 ) -> Row 39
+Copy Array 0 Row 33 -> Array 1 Row 2
+Compute MAJ in Array 0: ( C0, Row 1, Row 13 ) -> Row 33
+Copy Array 0 Row 38 -> Array 1 Row 3
+Compute MAJ in Array 0: ( C0, Row 2, Row 13 ) -> Row 38
+Copy Array 0 Row 33 -> Array 1 Row 4
+Compute MAJ in Array 0: ( C0, Row 3, Row 13 ) -> Row 33
+Copy Array 0 Row 33 -> Array 1 Row 5
+Compute MAJ in Array 0: ( C0, Row 4, Row 13 ) -> Row 33
+Copy Array 0 Row 33 -> Array 1 Row 6
+Compute MAJ in Array 0: ( C0, Row 5, Row 13 ) -> Row 33
+Copy Array 0 Row 33 -> Array 1 Row 7
+Compute MAJ in Array 0: ( C0, Row 6, Row 11 ) -> Row 33
+Copy Array 0 Row 33 -> Array 1 Row 8
+Compute MAJ in Array 1: ( C0, Row 7, Row 8 ) -> Row 9
+Compute XOR in Array 0: ( C0, Row 41, Row 63 ) -> Row 63
+Copy Array 0 Row 63 -> Array 1 Row 10
+Compute MAJ in Array 1: ( Row 6, Row 9, Row 10 ) -> Row 11
+Compute XOR in Array 0: ( Row 56, Row 45, Row 62 ) -> Row 62
+Copy Array 0 Row 62 -> Array 1 Row 12
+Compute MAJ in Array 1: ( Row 5, Row 11, Row 12 ) -> Row 13
+Compute XOR in Array 0: ( Row 55, Row 57, Row 61 ) -> Row 61
+Copy Array 1 Row 13 -> Array 0 Row 41
+Compute MAJ in Array 0: ( Row 38, Row 41, Row 61 ) -> Row 45
+Compute XOR in Array 0: ( Row 54, Row 37, Row 60 ) -> Row 60
+Copy Array 1 Row 4 -> Array 0 Row 37
+Compute MAJ in Array 0: ( Row 37, Row 45, Row 60 ) -> Row 54
+Compute XOR in Array 0: ( Row 53, Row 36, Row 59 ) -> Row 59
+Compute MAJ in Array 0: ( Row 39, Row 54, Row 59 ) -> Row 36
+Compute XOR in Array 0: ( Row 52, Row 35, Row 47 ) -> Row 47
+Compute MAJ in Array 0: ( Row 58, Row 36, Row 47 ) -> Row 35
+Compute XOR in Array 0: ( Row 51, Row 34, Row 46 ) -> Row 46
+Compute MAJ in Array 0: ( Row 42, Row 35, Row 46 ) -> Row 34
+Compute MAJ in Array 0: ( C0, Row 13, Row 14 ) -> Row 51
+Compute XOR in Array 0: ( Row 51, Row 34, Row 40 ) -> Row 52
+Compute MAJ in Array 0: ( C0, Row 14, Row 15 ) -> Row 53
+Compute MAJ in Array 0: ( C0, Row 12, Row 15 ) -> Row 55
+Compute MAJ in Array 0: ( C0, Row 10, Row 15 ) -> Row 56
+Compute MAJ in Array 0: ( C0, Row 8, Row 15 ) -> Row 57
+Compute MAJ in Array 0: ( C0, Row 1, Row 15 ) -> Row 33
+Compute MAJ in Array 0: ( C0, Row 2, Row 15 ) -> Row 62
+Compute MAJ in Array 0: ( C0, Row 16, Row 23 ) -> Row 63
+Compute MAJ in Array 0: ( C0, Row 3, Row 15 ) -> Row 37
+Compute XOR in Array 1: ( C0, Row 8, Row 7 ) -> Row 7
+Compute MAJ in Array 0: ( C0, Row 6, Row 13 ) -> Row 41
+Copy Array 0 Row 33 -> Array 1 Row 8
+Compute MAJ in Array 0: ( C0, Row 5, Row 15 ) -> Row 33
+Copy Array 0 Row 37 -> Array 1 Row 14
+Compute MAJ in Array 0: ( C0, Row 41, Row 33 ) -> Row 37
+Copy Array 0 Row 37 -> Array 1 Row 15
+Compute MAJ in Array 0: ( C0, Row 4, Row 15 ) -> Row 37
+Copy Array 0 Row 37 -> Array 1 Row 16
+Compute MAJ in Array 1: ( Row 7, Row 15, Row 16 ) -> Row 17
+Compute XOR in Array 1: ( Row 10, Row 9, Row 6 ) -> Row 6
+Compute MAJ in Array 1: ( Row 14, Row 17, Row 6 ) -> Row 9
+Compute XOR in Array 1: ( Row 12, Row 11, Row 5 ) -> Row 5
+Copy Array 0 Row 62 -> Array 1 Row 10
+Compute MAJ in Array 1: ( Row 10, Row 9, Row 5 ) -> Row 11
+Copy Array 1 Row 13 -> Array 0 Row 37
+Compute XOR in Array 0: ( Row 61, Row 37, Row 38 ) -> Row 38
+Copy Array 0 Row 38 -> Array 1 Row 12
+Compute MAJ in Array 1: ( Row 8, Row 11, Row 12 ) -> Row 13
+Copy Array 1 Row 4 -> Array 0 Row 37
+Compute XOR in Array 0: ( Row 60, Row 45, Row 37 ) -> Row 37
+Copy Array 1 Row 13 -> Array 0 Row 45
+Compute MAJ in Array 0: ( Row 57, Row 45, Row 37 ) -> Row 60
+Compute XOR in Array 0: ( Row 59, Row 54, Row 39 ) -> Row 39
+Compute MAJ in Array 0: ( Row 56, Row 60, Row 39 ) -> Row 54
+Compute MAJ in Array 0: ( C0, Row 16, Row 19 ) -> Row 59
+Compute XOR in Array 0: ( Row 47, Row 36, Row 58 ) -> Row 58
+Compute MAJ in Array 0: ( Row 55, Row 54, Row 58 ) -> Row 36
+Compute XOR in Array 0: ( Row 46, Row 35, Row 42 ) -> Row 42
+Compute MAJ in Array 0: ( Row 53, Row 36, Row 42 ) -> Row 35
+Compute MAJ in Array 0: ( C0, Row 15, Row 16 ) -> Row 46
+Compute XOR in Array 0: ( Row 46, Row 35, Row 52 ) -> Row 47
+Compute MAJ in Array 0: ( C0, Row 16, Row 17 ) -> Row 61
+Compute MAJ in Array 0: ( C0, Row 14, Row 17 ) -> Row 38
+Compute MAJ in Array 0: ( C0, Row 12, Row 17 ) -> Row 62
+Compute MAJ in Array 0: ( C0, Row 10, Row 17 ) -> Row 45
+Copy Array 0 Row 37 -> Array 1 Row 4
+Compute MAJ in Array 0: ( C0, Row 8, Row 17 ) -> Row 37
+Copy Array 0 Row 57 -> Array 1 Row 18
+Compute MAJ in Array 0: ( C0, Row 1, Row 17 ) -> Row 57
+Compute XOR in Array 0: ( C0, Row 33, Row 41 ) -> Row 41
+Compute MAJ in Array 0: ( C0, Row 6, Row 15 ) -> Row 33
+Copy Array 0 Row 33 -> Array 1 Row 19
+Compute MAJ in Array 0: ( C0, Row 5, Row 17 ) -> Row 33
+Copy Array 0 Row 33 -> Array 1 Row 20
+Compute MAJ in Array 1: ( C0, Row 19, Row 20 ) -> Row 21
+Compute MAJ in Array 0: ( C0, Row 4, Row 17 ) -> Row 33
+Copy Array 0 Row 41 -> Array 1 Row 22
+Copy Array 0 Row 33 -> Array 1 Row 23
+Compute MAJ in Array 1: ( Row 22, Row 21, Row 23 ) -> Row 24
+Compute MAJ in Array 0: ( C0, Row 3, Row 17 ) -> Row 33
+Compute XOR in Array 1: ( Row 16, Row 15, Row 7 ) -> Row 7
+Copy Array 0 Row 33 -> Array 1 Row 15
+Compute MAJ in Array 1: ( Row 24, Row 15, Row 7 ) -> Row 16
+Compute MAJ in Array 0: ( C0, Row 2, Row 17 ) -> Row 33
+Compute XOR in Array 1: ( Row 6, Row 17, Row 14 ) -> Row 14
+Copy Array 0 Row 33 -> Array 1 Row 6
+Compute MAJ in Array 1: ( Row 16, Row 6, Row 14 ) -> Row 17
+Compute XOR in Array 1: ( Row 5, Row 9, Row 10 ) -> Row 10
+Copy Array 0 Row 57 -> Array 1 Row 5
+Compute MAJ in Array 1: ( Row 5, Row 17, Row 10 ) -> Row 9
+Compute XOR in Array 1: ( Row 12, Row 11, Row 8 ) -> Row 8
+Copy Array 0 Row 37 -> Array 1 Row 11
+Compute MAJ in Array 1: ( Row 11, Row 9, Row 8 ) -> Row 12
+Compute XOR in Array 1: ( Row 4, Row 13, Row 18 ) -> Row 18
+Copy Array 0 Row 45 -> Array 1 Row 4
+Compute MAJ in Array 1: ( Row 4, Row 12, Row 18 ) -> Row 13
+Compute XOR in Array 0: ( Row 39, Row 60, Row 56 ) -> Row 56
+Copy Array 1 Row 13 -> Array 0 Row 39
+Compute MAJ in Array 0: ( Row 62, Row 39, Row 56 ) -> Row 60
+Compute XOR in Array 0: ( Row 58, Row 54, Row 55 ) -> Row 55
+Compute MAJ in Array 0: ( Row 38, Row 60, Row 55 ) -> Row 54
+Compute XOR in Array 0: ( Row 42, Row 36, Row 53 ) -> Row 53
+Compute MAJ in Array 0: ( Row 61, Row 54, Row 53 ) -> Row 36
+Compute MAJ in Array 0: ( C0, Row 17, Row 18 ) -> Row 42
+Compute XOR in Array 0: ( Row 42, Row 36, Row 47 ) -> Row 58
+Compute MAJ in Array 0: ( C0, Row 18, Row 19 ) -> Row 33
+Compute MAJ in Array 0: ( C0, Row 14, Row 19 ) -> Row 37
+Compute MAJ in Array 0: ( C0, Row 12, Row 19 ) -> Row 41
+Compute XOR in Array 1: ( C0, Row 20, Row 19 ) -> Row 19
+Compute MAJ in Array 0: ( C0, Row 6, Row 17 ) -> Row 45
+Compute MAJ in Array 0: ( C0, Row 5, Row 19 ) -> Row 57
+Compute MAJ in Array 0: ( C0, Row 45, Row 57 ) -> Row 39
+Copy Array 0 Row 39 -> Array 1 Row 20
+Compute MAJ in Array 0: ( C0, Row 4, Row 19 ) -> Row 39
+Copy Array 0 Row 39 -> Array 1 Row 25
+Compute MAJ in Array 1: ( Row 19, Row 20, Row 25 ) -> Row 26
+Compute MAJ in Array 0: ( C0, Row 3, Row 19 ) -> Row 39
+Compute XOR in Array 1: ( Row 23, Row 21, Row 22 ) -> Row 22
+Copy Array 0 Row 39 -> Array 1 Row 21
+Compute MAJ in Array 1: ( Row 26, Row 21, Row 22 ) -> Row 23
+Compute MAJ in Array 0: ( C0, Row 2, Row 19 ) -> Row 39
+Compute XOR in Array 1: ( Row 7, Row 15, Row 24 ) -> Row 24
+Copy Array 0 Row 39 -> Array 1 Row 7
+Compute MAJ in Array 1: ( Row 23, Row 7, Row 24 ) -> Row 15
+Compute MAJ in Array 0: ( C0, Row 1, Row 19 ) -> Row 39
+Compute XOR in Array 1: ( Row 14, Row 6, Row 16 ) -> Row 16
+Copy Array 0 Row 39 -> Array 1 Row 6
+Compute MAJ in Array 1: ( Row 15, Row 6, Row 16 ) -> Row 14
+Compute MAJ in Array 0: ( C0, Row 8, Row 19 ) -> Row 39
+Compute XOR in Array 1: ( Row 10, Row 17, Row 5 ) -> Row 5
+Copy Array 0 Row 39 -> Array 1 Row 10
+Compute MAJ in Array 1: ( Row 14, Row 10, Row 5 ) -> Row 17
+Compute XOR in Array 1: ( Row 8, Row 9, Row 11 ) -> Row 11
+Compute MAJ in Array 1: ( Row 0, Row 17, Row 11 ) -> Row 8
+Compute XOR in Array 1: ( Row 18, Row 12, Row 4 ) -> Row 4
+Copy Array 0 Row 41 -> Array 1 Row 9
+Compute MAJ in Array 1: ( Row 9, Row 8, Row 4 ) -> Row 12
+Copy Array 1 Row 13 -> Array 0 Row 39
+Compute XOR in Array 0: ( Row 56, Row 39, Row 62 ) -> Row 62
+Copy Array 1 Row 12 -> Array 0 Row 39
+Compute MAJ in Array 0: ( Row 37, Row 39, Row 62 ) -> Row 56
+Compute XOR in Array 0: ( Row 55, Row 60, Row 38 ) -> Row 38
+Compute MAJ in Array 0: ( Row 59, Row 56, Row 38 ) -> Row 55
+Compute XOR in Array 0: ( Row 53, Row 54, Row 61 ) -> Row 61
+Compute MAJ in Array 0: ( Row 33, Row 55, Row 61 ) -> Row 53
+Compute MAJ in Array 0: ( C0, Row 19, Row 20 ) -> Row 54
+Compute XOR in Array 0: ( Row 54, Row 53, Row 58 ) -> Row 60
+Compute MAJ in Array 0: ( C0, Row 20, Row 21 ) -> Row 41
+Compute MAJ in Array 0: ( C0, Row 18, Row 21 ) -> Row 39
+Copy Array 0 Row 37 -> Array 1 Row 13
+Compute MAJ in Array 0: ( C0, Row 16, Row 21 ) -> Row 37
+Copy Array 0 Row 62 -> Array 1 Row 18
+Compute MAJ in Array 0: ( C0, Row 14, Row 21 ) -> Row 62
+Compute XOR in Array 0: ( C0, Row 57, Row 45 ) -> Row 45
+Compute MAJ in Array 0: ( C0, Row 6, Row 19 ) -> Row 57
+Copy Array 0 Row 37 -> Array 1 Row 27
+Compute MAJ in Array 0: ( C0, Row 5, Row 21 ) -> Row 37
+Copy Array 0 Row 39 -> Array 1 Row 28
+Compute MAJ in Array 0: ( C0, Row 57, Row 37 ) -> Row 39
+Copy Array 0 Row 41 -> Array 1 Row 29
+Compute MAJ in Array 0: ( C0, Row 4, Row 21 ) -> Row 41
+Copy Array 0 Row 60 -> Array 1 Row 30
+Compute MAJ in Array 0: ( Row 45, Row 39, Row 41 ) -> Row 60
+Copy Array 0 Row 60 -> Array 1 Row 31
+Compute MAJ in Array 0: ( C0, Row 3, Row 21 ) -> Row 60
+Compute XOR in Array 1: ( Row 25, Row 20, Row 19 ) -> Row 19
+Copy Array 0 Row 60 -> Array 1 Row 20
+Compute MAJ in Array 1: ( Row 31, Row 20, Row 19 ) -> Row 25
+Compute MAJ in Array 0: ( C0, Row 2, Row 21 ) -> Row 60
+Compute XOR in Array 1: ( Row 22, Row 21, Row 26 ) -> Row 26
+Copy Array 0 Row 60 -> Array 1 Row 21
+Compute MAJ in Array 1: ( Row 25, Row 21, Row 26 ) -> Row 22
+Compute MAJ in Array 0: ( C0, Row 1, Row 21 ) -> Row 60
+Compute XOR in Array 1: ( Row 24, Row 7, Row 23 ) -> Row 23
+Copy Array 0 Row 60 -> Array 1 Row 7
+Compute MAJ in Array 1: ( Row 22, Row 7, Row 23 ) -> Row 24
+Compute MAJ in Array 0: ( C0, Row 8, Row 21 ) -> Row 60
+Compute XOR in Array 1: ( Row 16, Row 6, Row 15 ) -> Row 15
+Copy Array 0 Row 60 -> Array 1 Row 6
+Compute MAJ in Array 1: ( Row 24, Row 6, Row 15 ) -> Row 16
+Compute MAJ in Array 0: ( C0, Row 10, Row 21 ) -> Row 60
+Compute XOR in Array 1: ( Row 5, Row 10, Row 14 ) -> Row 14
+Copy Array 0 Row 60 -> Array 1 Row 5
+Compute MAJ in Array 1: ( Row 16, Row 5, Row 14 ) -> Row 10
+Compute MAJ in Array 0: ( C0, Row 12, Row 21 ) -> Row 60
+Compute XOR in Array 1: ( Row 11, Row 17, Row 0 ) -> Row 0
+Copy Array 0 Row 60 -> Array 1 Row 11
+Compute MAJ in Array 1: ( Row 10, Row 11, Row 0 ) -> Row 17
+Compute XOR in Array 1: ( Row 4, Row 8, Row 9 ) -> Row 9
+Copy Array 0 Row 62 -> Array 1 Row 4
+Compute MAJ in Array 1: ( Row 4, Row 17, Row 9 ) -> Row 8
+Compute XOR in Array 1: ( Row 18, Row 12, Row 13 ) -> Row 13
+Compute MAJ in Array 1: ( Row 27, Row 8, Row 13 ) -> Row 12
+Compute XOR in Array 0: ( Row 38, Row 56, Row 59 ) -> Row 59
+Copy Array 0 Row 59 -> Array 1 Row 18
+Compute MAJ in Array 1: ( Row 28, Row 12, Row 18 ) -> Row 32
+Compute XOR in Array 0: ( Row 61, Row 55, Row 33 ) -> Row 33
+Copy Array 0 Row 33 -> Array 1 Row 33
+Compute MAJ in Array 1: ( Row 29, Row 32, Row 33 ) -> Row 34
+Compute MAJ in Array 0: ( C0, Row 21, Row 22 ) -> Row 38
+Copy Array 0 Row 38 -> Array 1 Row 35
+Compute XOR in Array 1: ( Row 35, Row 34, Row 30 ) -> Row 36
+Compute MAJ in Array 0: ( C0, Row 22, Row 23 ) -> Row 55
+Compute MAJ in Array 0: ( C0, Row 20, Row 23 ) -> Row 56
+Compute MAJ in Array 0: ( C0, Row 18, Row 23 ) -> Row 61
+Compute XOR in Array 0: ( C0, Row 37, Row 57 ) -> Row 57
+Compute MAJ in Array 0: ( C0, Row 6, Row 21 ) -> Row 37
+Compute MAJ in Array 0: ( C0, Row 5, Row 23 ) -> Row 33
+Compute MAJ in Array 0: ( C0, Row 37, Row 33 ) -> Row 38
+Compute MAJ in Array 0: ( C0, Row 4, Row 23 ) -> Row 59
+Compute MAJ in Array 0: ( Row 57, Row 38, Row 59 ) -> Row 60
+Compute MAJ in Array 0: ( C0, Row 3, Row 23 ) -> Row 62
+Compute XOR in Array 0: ( Row 41, Row 39, Row 45 ) -> Row 45
+Compute MAJ in Array 0: ( Row 60, Row 62, Row 45 ) -> Row 39
+Compute MAJ in Array 0: ( C0, Row 2, Row 23 ) -> Row 41
+Compute XOR in Array 1: ( Row 19, Row 20, Row 31 ) -> Row 31
+Copy Array 0 Row 39 -> Array 1 Row 19
+Copy Array 0 Row 41 -> Array 1 Row 20
+Compute MAJ in Array 1: ( Row 19, Row 20, Row 31 ) -> Row 37
+Compute MAJ in Array 0: ( C0, Row 1, Row 23 ) -> Row 39
+Compute XOR in Array 1: ( Row 26, Row 21, Row 25 ) -> Row 25
+Copy Array 0 Row 39 -> Array 1 Row 21
+Compute MAJ in Array 1: ( Row 37, Row 21, Row 25 ) -> Row 26
+Compute MAJ in Array 0: ( C0, Row 8, Row 23 ) -> Row 39
+Compute XOR in Array 1: ( Row 23, Row 7, Row 22 ) -> Row 22
+Copy Array 0 Row 39 -> Array 1 Row 7
+Compute MAJ in Array 1: ( Row 26, Row 7, Row 22 ) -> Row 23
+Compute MAJ in Array 0: ( C0, Row 10, Row 23 ) -> Row 39
+Compute XOR in Array 1: ( Row 15, Row 6, Row 24 ) -> Row 24
+Copy Array 0 Row 39 -> Array 1 Row 6
+Compute MAJ in Array 1: ( Row 23, Row 6, Row 24 ) -> Row 15
+Compute MAJ in Array 0: ( C0, Row 12, Row 23 ) -> Row 39
+Compute XOR in Array 1: ( Row 14, Row 5, Row 16 ) -> Row 16
+Copy Array 0 Row 39 -> Array 1 Row 5
+Compute MAJ in Array 1: ( Row 15, Row 5, Row 16 ) -> Row 14
+Compute MAJ in Array 0: ( C0, Row 14, Row 23 ) -> Row 39
+Compute XOR in Array 1: ( Row 0, Row 11, Row 10 ) -> Row 10
+Copy Array 0 Row 39 -> Array 1 Row 0
+Compute MAJ in Array 1: ( Row 14, Row 0, Row 10 ) -> Row 11
+Compute XOR in Array 1: ( Row 9, Row 17, Row 4 ) -> Row 4
+Copy Array 0 Row 63 -> Array 1 Row 9
+Compute MAJ in Array 1: ( Row 11, Row 9, Row 4 ) -> Row 17
+Compute XOR in Array 1: ( Row 13, Row 8, Row 27 ) -> Row 27
+Copy Array 0 Row 61 -> Array 1 Row 8
+Compute MAJ in Array 1: ( Row 8, Row 17, Row 27 ) -> Row 13
+Compute XOR in Array 1: ( Row 18, Row 12, Row 28 ) -> Row 28
+Copy Array 0 Row 56 -> Array 1 Row 12
+Compute MAJ in Array 1: ( Row 12, Row 13, Row 28 ) -> Row 18
+Compute XOR in Array 1: ( Row 33, Row 32, Row 29 ) -> Row 29
+Copy Array 0 Row 55 -> Array 1 Row 32
+Compute MAJ in Array 1: ( Row 32, Row 18, Row 29 ) -> Row 33
+Compute MAJ in Array 0: ( C0, Row 23, Row 24 ) -> Row 39
+Copy Array 0 Row 39 -> Array 1 Row 38
+Compute XOR in Array 1: ( Row 38, Row 33, Row 36 ) -> Row 39
+Compute MAJ in Array 0: ( C0, Row 24, Row 25 ) -> Row 39
+Compute MAJ in Array 0: ( C0, Row 22, Row 25 ) -> Row 41
+Compute XOR in Array 0: ( C0, Row 33, Row 37 ) -> Row 37
+Compute MAJ in Array 0: ( C0, Row 6, Row 23 ) -> Row 33
+Compute MAJ in Array 0: ( C0, Row 5, Row 25 ) -> Row 55
+Compute MAJ in Array 0: ( C0, Row 33, Row 55 ) -> Row 56
+Compute MAJ in Array 0: ( C0, Row 4, Row 25 ) -> Row 61
+Compute MAJ in Array 0: ( Row 37, Row 56, Row 61 ) -> Row 63
+Copy Array 0 Row 39 -> Array 1 Row 40
+Compute MAJ in Array 0: ( C0, Row 3, Row 25 ) -> Row 39
+Compute XOR in Array 0: ( Row 59, Row 38, Row 57 ) -> Row 57
+Compute MAJ in Array 0: ( Row 63, Row 39, Row 57 ) -> Row 38
+Compute MAJ in Array 0: ( C0, Row 2, Row 25 ) -> Row 59
+Compute XOR in Array 0: ( Row 45, Row 62, Row 60 ) -> Row 60
+Compute MAJ in Array 0: ( Row 38, Row 59, Row 60 ) -> Row 45
+Compute MAJ in Array 0: ( C0, Row 1, Row 25 ) -> Row 62
+Compute XOR in Array 1: ( Row 31, Row 20, Row 19 ) -> Row 19
+Copy Array 0 Row 45 -> Array 1 Row 20
+Copy Array 0 Row 62 -> Array 1 Row 31
+Compute MAJ in Array 1: ( Row 20, Row 31, Row 19 ) -> Row 41
+Compute MAJ in Array 0: ( C0, Row 8, Row 25 ) -> Row 45
+Compute XOR in Array 1: ( Row 25, Row 21, Row 37 ) -> Row 37
+Copy Array 0 Row 45 -> Array 1 Row 21
+Compute MAJ in Array 1: ( Row 41, Row 21, Row 37 ) -> Row 25
+Compute MAJ in Array 0: ( C0, Row 10, Row 25 ) -> Row 45
+Compute XOR in Array 1: ( Row 22, Row 7, Row 26 ) -> Row 26
+Copy Array 0 Row 45 -> Array 1 Row 7
+Compute MAJ in Array 1: ( Row 25, Row 7, Row 26 ) -> Row 22
+Compute MAJ in Array 0: ( C0, Row 12, Row 25 ) -> Row 45
+Compute XOR in Array 1: ( Row 24, Row 6, Row 23 ) -> Row 23
+Copy Array 0 Row 45 -> Array 1 Row 6
+Compute MAJ in Array 1: ( Row 22, Row 6, Row 23 ) -> Row 24
+Compute MAJ in Array 0: ( C0, Row 14, Row 25 ) -> Row 45
+Compute XOR in Array 1: ( Row 16, Row 5, Row 15 ) -> Row 15
+Copy Array 0 Row 45 -> Array 1 Row 5
+Compute MAJ in Array 1: ( Row 24, Row 5, Row 15 ) -> Row 16
+Compute MAJ in Array 0: ( C0, Row 16, Row 25 ) -> Row 45
+Compute XOR in Array 1: ( Row 10, Row 0, Row 14 ) -> Row 14
+Copy Array 0 Row 45 -> Array 1 Row 0
+Compute MAJ in Array 1: ( Row 16, Row 0, Row 14 ) -> Row 10
+Compute MAJ in Array 0: ( C0, Row 18, Row 25 ) -> Row 45
+Compute XOR in Array 1: ( Row 4, Row 9, Row 11 ) -> Row 11
+Copy Array 0 Row 45 -> Array 1 Row 4
+Compute MAJ in Array 1: ( Row 10, Row 4, Row 11 ) -> Row 9
+Compute MAJ in Array 0: ( C0, Row 20, Row 25 ) -> Row 45
+Compute XOR in Array 1: ( Row 27, Row 17, Row 8 ) -> Row 8
+Copy Array 0 Row 45 -> Array 1 Row 17
+Compute MAJ in Array 1: ( Row 9, Row 17, Row 8 ) -> Row 27
+Compute XOR in Array 1: ( Row 28, Row 13, Row 12 ) -> Row 12
+Copy Array 0 Row 41 -> Array 1 Row 13
+Compute MAJ in Array 1: ( Row 13, Row 27, Row 12 ) -> Row 28
+Compute XOR in Array 1: ( Row 29, Row 18, Row 32 ) -> Row 32
+Compute MAJ in Array 1: ( Row 40, Row 28, Row 32 ) -> Row 18
+Compute MAJ in Array 0: ( C0, Row 25, Row 26 ) -> Row 41
+Copy Array 0 Row 41 -> Array 1 Row 29
+Compute XOR in Array 1: ( Row 29, Row 18, Row 39 ) -> Row 42
+Compute MAJ in Array 0: ( C0, Row 26, Row 27 ) -> Row 41
+Compute XOR in Array 0: ( C0, Row 55, Row 33 ) -> Row 33
+Compute MAJ in Array 0: ( C0, Row 6, Row 25 ) -> Row 55
+Compute MAJ in Array 0: ( C0, Row 5, Row 27 ) -> Row 45
+Compute MAJ in Array 0: ( C0, Row 55, Row 45 ) -> Row 62
+Copy Array 0 Row 41 -> Array 1 Row 43
+Compute MAJ in Array 0: ( C0, Row 4, Row 27 ) -> Row 41
+Copy Array 0 Row 45 -> Array 1 Row 44
+Compute MAJ in Array 0: ( Row 33, Row 62, Row 41 ) -> Row 45
+Copy Array 0 Row 55 -> Array 1 Row 45
+Compute MAJ in Array 0: ( C0, Row 3, Row 27 ) -> Row 55
+Compute XOR in Array 0: ( Row 61, Row 56, Row 37 ) -> Row 37
+Compute MAJ in Array 0: ( Row 45, Row 55, Row 37 ) -> Row 56
+Compute MAJ in Array 0: ( C0, Row 2, Row 27 ) -> Row 61
+Compute XOR in Array 0: ( Row 57, Row 39, Row 63 ) -> Row 63
+Compute MAJ in Array 0: ( Row 56, Row 61, Row 63 ) -> Row 39
+Compute MAJ in Array 0: ( C0, Row 1, Row 27 ) -> Row 57
+Compute XOR in Array 0: ( Row 60, Row 59, Row 38 ) -> Row 38
+Compute MAJ in Array 0: ( Row 39, Row 57, Row 38 ) -> Row 59
+Compute MAJ in Array 0: ( C0, Row 8, Row 27 ) -> Row 60
+Compute XOR in Array 1: ( Row 19, Row 31, Row 20 ) -> Row 20
+Copy Array 0 Row 59 -> Array 1 Row 19
+Copy Array 0 Row 60 -> Array 1 Row 31
+Compute MAJ in Array 1: ( Row 19, Row 31, Row 20 ) -> Row 46
+Compute MAJ in Array 0: ( C0, Row 10, Row 27 ) -> Row 59
+Compute XOR in Array 1: ( Row 37, Row 21, Row 41 ) -> Row 41
+Copy Array 0 Row 59 -> Array 1 Row 21
+Compute MAJ in Array 1: ( Row 46, Row 21, Row 41 ) -> Row 37
+Compute MAJ in Array 0: ( C0, Row 12, Row 27 ) -> Row 59
+Compute XOR in Array 1: ( Row 26, Row 7, Row 25 ) -> Row 25
+Copy Array 0 Row 59 -> Array 1 Row 7
+Compute MAJ in Array 1: ( Row 37, Row 7, Row 25 ) -> Row 26
+Compute MAJ in Array 0: ( C0, Row 14, Row 27 ) -> Row 59
+Compute XOR in Array 1: ( Row 23, Row 6, Row 22 ) -> Row 22
+Copy Array 0 Row 59 -> Array 1 Row 6
+Compute MAJ in Array 1: ( Row 26, Row 6, Row 22 ) -> Row 23
+Compute MAJ in Array 0: ( C0, Row 16, Row 27 ) -> Row 59
+Compute XOR in Array 1: ( Row 15, Row 5, Row 24 ) -> Row 24
+Copy Array 0 Row 59 -> Array 1 Row 5
+Compute MAJ in Array 1: ( Row 23, Row 5, Row 24 ) -> Row 15
+Compute MAJ in Array 0: ( C0, Row 18, Row 27 ) -> Row 59
+Compute XOR in Array 1: ( Row 14, Row 0, Row 16 ) -> Row 16
+Copy Array 0 Row 59 -> Array 1 Row 0
+Compute MAJ in Array 1: ( Row 15, Row 0, Row 16 ) -> Row 14
+Compute MAJ in Array 0: ( C0, Row 20, Row 27 ) -> Row 59
+Compute XOR in Array 1: ( Row 11, Row 4, Row 10 ) -> Row 10
+Copy Array 0 Row 59 -> Array 1 Row 4
+Compute MAJ in Array 1: ( Row 14, Row 4, Row 10 ) -> Row 11
+Compute MAJ in Array 0: ( C0, Row 22, Row 27 ) -> Row 59
+Compute XOR in Array 1: ( Row 8, Row 17, Row 9 ) -> Row 9
+Copy Array 0 Row 59 -> Array 1 Row 8
+Compute MAJ in Array 1: ( Row 11, Row 8, Row 9 ) -> Row 17
+Compute MAJ in Array 0: ( C0, Row 24, Row 27 ) -> Row 59
+Compute XOR in Array 1: ( Row 12, Row 27, Row 13 ) -> Row 13
+Copy Array 0 Row 59 -> Array 1 Row 12
+Compute MAJ in Array 1: ( Row 17, Row 12, Row 13 ) -> Row 27
+Compute XOR in Array 1: ( Row 32, Row 28, Row 40 ) -> Row 40
+Compute MAJ in Array 1: ( Row 43, Row 27, Row 40 ) -> Row 28
+Compute XOR in Array 1: ( C0, Row 28, Row 42 ) -> Row 32
+Compute XOR in Array 1: ( C0, Row 44, Row 45 ) -> Row 45
+Compute MAJ in Array 0: ( Row 52, Row 35, Row 46 ) -> Row 52
+Compute MAJ in Array 0: ( C0, Row 6, Row 27 ) -> Row 35
+Compute MAJ in Array 0: ( C0, Row 5, Row 28 ) -> Row 46
+Compute MAJ in Array 0: ( C0, Row 35, Row 46 ) -> Row 59
+Compute MAJ in Array 0: ( C0, Row 4, Row 28 ) -> Row 60
+Copy Array 0 Row 59 -> Array 1 Row 44
+Copy Array 0 Row 60 -> Array 1 Row 47
+Compute MAJ in Array 1: ( Row 45, Row 44, Row 47 ) -> Row 48
+Compute MAJ in Array 0: ( C0, Row 3, Row 28 ) -> Row 59
+Compute XOR in Array 0: ( Row 41, Row 62, Row 33 ) -> Row 33
+Copy Array 1 Row 48 -> Array 0 Row 41
+Compute MAJ in Array 0: ( Row 41, Row 59, Row 33 ) -> Row 62
+Compute MAJ in Array 0: ( C0, Row 2, Row 28 ) -> Row 60
+Compute XOR in Array 0: ( Row 37, Row 55, Row 45 ) -> Row 45
+Compute MAJ in Array 0: ( Row 62, Row 60, Row 45 ) -> Row 37
+Compute MAJ in Array 0: ( C0, Row 1, Row 28 ) -> Row 55
+Compute XOR in Array 0: ( Row 63, Row 61, Row 56 ) -> Row 56
+Compute MAJ in Array 0: ( Row 37, Row 55, Row 56 ) -> Row 61
+Compute MAJ in Array 0: ( C0, Row 8, Row 28 ) -> Row 63
+Compute MAJ in Array 0: ( C0, Row 12, Row 28 ) -> Row 41
+Compute XOR in Array 0: ( Row 38, Row 57, Row 39 ) -> Row 39
+Compute MAJ in Array 0: ( Row 61, Row 63, Row 39 ) -> Row 38
+Compute MAJ in Array 0: ( C0, Row 10, Row 28 ) -> Row 57
+Compute XOR in Array 1: ( Row 20, Row 31, Row 19 ) -> Row 19
+Copy Array 0 Row 38 -> Array 1 Row 20
+Copy Array 0 Row 57 -> Array 1 Row 31
+Compute MAJ in Array 1: ( Row 20, Row 31, Row 19 ) -> Row 49
+Compute XOR in Array 1: ( Row 41, Row 21, Row 46 ) -> Row 46
+Copy Array 0 Row 41 -> Array 1 Row 21
+Compute MAJ in Array 1: ( Row 49, Row 21, Row 46 ) -> Row 41
+Compute MAJ in Array 0: ( C0, Row 14, Row 28 ) -> Row 41
+Compute XOR in Array 1: ( Row 25, Row 7, Row 37 ) -> Row 37
+Copy Array 0 Row 41 -> Array 1 Row 7
+Compute MAJ in Array 1: ( Row 41, Row 7, Row 37 ) -> Row 25
+Compute MAJ in Array 0: ( C0, Row 16, Row 28 ) -> Row 41
+Compute XOR in Array 1: ( Row 22, Row 6, Row 26 ) -> Row 26
+Copy Array 0 Row 41 -> Array 1 Row 6
+Compute MAJ in Array 1: ( Row 25, Row 6, Row 26 ) -> Row 22
+Compute MAJ in Array 0: ( C0, Row 18, Row 28 ) -> Row 41
+Compute XOR in Array 1: ( Row 24, Row 5, Row 23 ) -> Row 23
+Copy Array 0 Row 41 -> Array 1 Row 5
+Compute MAJ in Array 1: ( Row 22, Row 5, Row 23 ) -> Row 24
+Compute MAJ in Array 0: ( C0, Row 20, Row 28 ) -> Row 41
+Compute XOR in Array 1: ( Row 16, Row 0, Row 15 ) -> Row 15
+Copy Array 0 Row 41 -> Array 1 Row 0
+Compute MAJ in Array 1: ( Row 24, Row 0, Row 15 ) -> Row 16
+Compute MAJ in Array 0: ( C0, Row 22, Row 28 ) -> Row 41
+Compute XOR in Array 1: ( Row 10, Row 4, Row 14 ) -> Row 14
+Copy Array 0 Row 41 -> Array 1 Row 4
+Compute MAJ in Array 1: ( Row 16, Row 4, Row 14 ) -> Row 10
+Compute MAJ in Array 0: ( C0, Row 24, Row 28 ) -> Row 41
+Compute XOR in Array 1: ( Row 9, Row 8, Row 11 ) -> Row 11
+Copy Array 0 Row 41 -> Array 1 Row 8
+Compute MAJ in Array 1: ( Row 10, Row 8, Row 11 ) -> Row 9
+Compute MAJ in Array 0: ( C0, Row 26, Row 28 ) -> Row 41
+Compute XOR in Array 1: ( Row 13, Row 12, Row 17 ) -> Row 17
+Copy Array 0 Row 41 -> Array 1 Row 12
+Compute MAJ in Array 1: ( Row 9, Row 12, Row 17 ) -> Row 13
+Compute XOR in Array 0: ( C0, Row 46, Row 35 ) -> Row 35
+Compute MAJ in Array 0: ( C0, Row 6, Row 28 ) -> Row 46
+Compute MAJ in Array 0: ( C0, Row 5, Row 29 ) -> Row 41
+Compute MAJ in Array 0: ( C0, Row 46, Row 41 ) -> Row 38
+Compute MAJ in Array 0: ( C0, Row 4, Row 29 ) -> Row 57
+Copy Array 0 Row 33 -> Array 1 Row 50
+Compute MAJ in Array 0: ( Row 35, Row 38, Row 57 ) -> Row 33
+Copy Array 0 Row 59 -> Array 1 Row 51
+Compute MAJ in Array 0: ( C0, Row 3, Row 29 ) -> Row 59
+Compute XOR in Array 1: ( Row 47, Row 44, Row 45 ) -> Row 45
+Copy Array 0 Row 33 -> Array 1 Row 44
+Copy Array 0 Row 59 -> Array 1 Row 47
+Compute MAJ in Array 1: ( Row 44, Row 47, Row 45 ) -> Row 52
+Compute MAJ in Array 0: ( C0, Row 2, Row 29 ) -> Row 33
+Compute XOR in Array 1: ( Row 50, Row 51, Row 48 ) -> Row 48
+Copy Array 0 Row 33 -> Array 1 Row 50
+Compute MAJ in Array 1: ( Row 52, Row 50, Row 48 ) -> Row 51
+Compute MAJ in Array 0: ( C0, Row 1, Row 29 ) -> Row 33
+Compute XOR in Array 0: ( Row 45, Row 60, Row 62 ) -> Row 62
+Copy Array 1 Row 51 -> Array 0 Row 45
+Compute MAJ in Array 0: ( Row 45, Row 33, Row 62 ) -> Row 60
+Compute MAJ in Array 0: ( C0, Row 8, Row 29 ) -> Row 59
+Compute XOR in Array 0: ( Row 56, Row 55, Row 37 ) -> Row 37
+Compute MAJ in Array 0: ( Row 60, Row 59, Row 37 ) -> Row 55
+Compute MAJ in Array 0: ( C0, Row 10, Row 29 ) -> Row 56
+Compute XOR in Array 0: ( Row 39, Row 63, Row 61 ) -> Row 61
+Compute MAJ in Array 0: ( Row 55, Row 56, Row 61 ) -> Row 39
+Compute MAJ in Array 0: ( C0, Row 12, Row 29 ) -> Row 63
+Compute MAJ in Array 0: ( C0, Row 6, Row 31 ) -> Row 45
+Compute XOR in Array 1: ( Row 19, Row 31, Row 20 ) -> Row 20
+Copy Array 0 Row 39 -> Array 1 Row 19
+Copy Array 0 Row 63 -> Array 1 Row 31
+Compute MAJ in Array 1: ( Row 19, Row 31, Row 20 ) -> Row 53
+Compute MAJ in Array 0: ( C0, Row 14, Row 29 ) -> Row 39
+Compute XOR in Array 1: ( Row 46, Row 21, Row 49 ) -> Row 49
+Copy Array 0 Row 39 -> Array 1 Row 21
+Compute MAJ in Array 1: ( Row 53, Row 21, Row 49 ) -> Row 46
+Compute MAJ in Array 0: ( C0, Row 14, Row 31 ) -> Row 39
+Compute MAJ in Array 0: ( C0, Row 16, Row 29 ) -> Row 63
+Compute XOR in Array 1: ( Row 37, Row 7, Row 41 ) -> Row 41
+Copy Array 0 Row 63 -> Array 1 Row 7
+Compute MAJ in Array 1: ( Row 46, Row 7, Row 41 ) -> Row 37
+Compute MAJ in Array 0: ( C0, Row 18, Row 29 ) -> Row 63
+Compute XOR in Array 1: ( Row 26, Row 6, Row 25 ) -> Row 25
+Copy Array 0 Row 63 -> Array 1 Row 6
+Compute MAJ in Array 1: ( Row 37, Row 6, Row 25 ) -> Row 26
+Compute MAJ in Array 0: ( C0, Row 20, Row 29 ) -> Row 63
+Compute XOR in Array 1: ( Row 23, Row 5, Row 22 ) -> Row 22
+Copy Array 0 Row 63 -> Array 1 Row 5
+Compute MAJ in Array 1: ( Row 26, Row 5, Row 22 ) -> Row 23
+Compute MAJ in Array 0: ( Row 58, Row 53, Row 54 ) -> Row 58
+Compute MAJ in Array 0: ( C0, Row 22, Row 29 ) -> Row 53
+Compute XOR in Array 1: ( Row 15, Row 0, Row 24 ) -> Row 24
+Copy Array 0 Row 53 -> Array 1 Row 0
+Compute MAJ in Array 1: ( Row 23, Row 0, Row 24 ) -> Row 15
+Compute MAJ in Array 0: ( C0, Row 24, Row 29 ) -> Row 54
+Compute XOR in Array 1: ( Row 14, Row 4, Row 16 ) -> Row 16
+Copy Array 0 Row 54 -> Array 1 Row 4
+Compute MAJ in Array 1: ( Row 15, Row 4, Row 16 ) -> Row 14
+Compute MAJ in Array 0: ( C0, Row 26, Row 29 ) -> Row 53
+Compute XOR in Array 1: ( Row 11, Row 8, Row 10 ) -> Row 10
+Copy Array 0 Row 53 -> Array 1 Row 8
+Compute MAJ in Array 1: ( Row 14, Row 8, Row 10 ) -> Row 11
+Compute XOR in Array 0: ( C0, Row 41, Row 46 ) -> Row 46
+Compute MAJ in Array 0: ( C0, Row 6, Row 29 ) -> Row 41
+Compute MAJ in Array 0: ( C0, Row 5, Row 30 ) -> Row 53
+Compute MAJ in Array 0: ( C0, Row 41, Row 53 ) -> Row 54
+Compute MAJ in Array 0: ( C0, Row 4, Row 30 ) -> Row 63
+Copy Array 0 Row 33 -> Array 1 Row 54
+Compute MAJ in Array 0: ( Row 46, Row 54, Row 63 ) -> Row 33
+Copy Array 0 Row 62 -> Array 1 Row 55
+Compute MAJ in Array 0: ( C0, Row 3, Row 30 ) -> Row 62
+Compute XOR in Array 0: ( Row 57, Row 38, Row 35 ) -> Row 35
+Compute MAJ in Array 0: ( Row 33, Row 62, Row 35 ) -> Row 38
+Compute MAJ in Array 0: ( C0, Row 2, Row 30 ) -> Row 57
+Compute XOR in Array 1: ( Row 45, Row 47, Row 44 ) -> Row 44
+Copy Array 0 Row 38 -> Array 1 Row 45
+Copy Array 0 Row 57 -> Array 1 Row 47
+Compute MAJ in Array 1: ( Row 45, Row 47, Row 44 ) -> Row 56
+Compute MAJ in Array 0: ( C0, Row 1, Row 30 ) -> Row 38
+Compute XOR in Array 1: ( Row 48, Row 50, Row 52 ) -> Row 52
+Copy Array 0 Row 38 -> Array 1 Row 48
+Compute MAJ in Array 1: ( Row 56, Row 48, Row 52 ) -> Row 50
+Compute MAJ in Array 0: ( C0, Row 8, Row 30 ) -> Row 38
+Compute XOR in Array 1: ( Row 55, Row 54, Row 51 ) -> Row 51
+Copy Array 0 Row 38 -> Array 1 Row 54
+Compute MAJ in Array 1: ( Row 50, Row 54, Row 51 ) -> Row 55
+Compute MAJ in Array 0: ( C0, Row 10, Row 30 ) -> Row 38
+Compute MAJ in Array 0: ( C0, Row 15, Row 18 ) -> Row 57
+Compute XOR in Array 0: ( Row 37, Row 59, Row 60 ) -> Row 60
+Copy Array 1 Row 55 -> Array 0 Row 37
+Compute MAJ in Array 0: ( Row 37, Row 38, Row 60 ) -> Row 59
+Compute MAJ in Array 0: ( C0, Row 12, Row 30 ) -> Row 37
+Compute XOR in Array 0: ( Row 61, Row 56, Row 55 ) -> Row 55
+Compute MAJ in Array 0: ( Row 59, Row 37, Row 55 ) -> Row 56
+Compute MAJ in Array 0: ( C0, Row 14, Row 30 ) -> Row 61
+Compute XOR in Array 1: ( Row 20, Row 31, Row 19 ) -> Row 19
+Copy Array 0 Row 56 -> Array 1 Row 20
+Copy Array 0 Row 61 -> Array 1 Row 31
+Compute MAJ in Array 1: ( Row 20, Row 31, Row 19 ) -> Row 57
+Compute MAJ in Array 0: ( C0, Row 16, Row 30 ) -> Row 56
+Compute XOR in Array 1: ( Row 49, Row 21, Row 53 ) -> Row 53
+Copy Array 0 Row 56 -> Array 1 Row 21
+Compute MAJ in Array 1: ( Row 57, Row 21, Row 53 ) -> Row 49
+Compute MAJ in Array 0: ( C0, Row 18, Row 30 ) -> Row 56
+Compute XOR in Array 1: ( Row 41, Row 7, Row 46 ) -> Row 46
+Copy Array 0 Row 56 -> Array 1 Row 7
+Compute MAJ in Array 1: ( Row 49, Row 7, Row 46 ) -> Row 41
+Compute MAJ in Array 0: ( C0, Row 20, Row 30 ) -> Row 56
+Compute XOR in Array 1: ( Row 25, Row 6, Row 37 ) -> Row 37
+Copy Array 0 Row 56 -> Array 1 Row 6
+Compute MAJ in Array 1: ( Row 41, Row 6, Row 37 ) -> Row 25
+Compute MAJ in Array 0: ( C0, Row 22, Row 30 ) -> Row 56
+Compute XOR in Array 1: ( Row 22, Row 5, Row 26 ) -> Row 26
+Copy Array 0 Row 56 -> Array 1 Row 5
+Compute MAJ in Array 1: ( Row 25, Row 5, Row 26 ) -> Row 22
+Compute MAJ in Array 0: ( C0, Row 24, Row 30 ) -> Row 56
+Compute XOR in Array 1: ( Row 24, Row 0, Row 23 ) -> Row 23
+Copy Array 0 Row 56 -> Array 1 Row 0
+Compute MAJ in Array 1: ( Row 22, Row 0, Row 23 ) -> Row 24
+Compute MAJ in Array 0: ( C0, Row 26, Row 30 ) -> Row 56
+Compute XOR in Array 1: ( Row 16, Row 4, Row 15 ) -> Row 15
+Copy Array 0 Row 56 -> Array 1 Row 4
+Compute MAJ in Array 1: ( Row 24, Row 4, Row 15 ) -> Row 16
+Compute XOR in Array 0: ( C0, Row 53, Row 41 ) -> Row 41
+Compute MAJ in Array 0: ( C0, Row 6, Row 30 ) -> Row 53
+Compute MAJ in Array 0: ( C0, Row 5, Row 31 ) -> Row 56
+Compute MAJ in Array 0: ( C0, Row 53, Row 56 ) -> Row 61
+Copy Array 0 Row 38 -> Array 1 Row 58
+Compute MAJ in Array 0: ( C0, Row 4, Row 31 ) -> Row 38
+Copy Array 0 Row 60 -> Array 1 Row 59
+Compute MAJ in Array 0: ( Row 41, Row 61, Row 38 ) -> Row 60
+Copy Array 0 Row 39 -> Array 1 Row 60
+Compute MAJ in Array 0: ( C0, Row 3, Row 31 ) -> Row 39
+Compute XOR in Array 0: ( Row 63, Row 54, Row 46 ) -> Row 46
+Compute MAJ in Array 0: ( Row 60, Row 39, Row 46 ) -> Row 54
+Compute MAJ in Array 0: ( C0, Row 2, Row 31 ) -> Row 63
+Compute XOR in Array 0: ( Row 35, Row 62, Row 33 ) -> Row 33
+Compute MAJ in Array 0: ( Row 54, Row 63, Row 33 ) -> Row 35
+Compute MAJ in Array 0: ( C0, Row 1, Row 31 ) -> Row 62
+Compute XOR in Array 1: ( Row 44, Row 47, Row 45 ) -> Row 45
+Copy Array 0 Row 35 -> Array 1 Row 44
+Copy Array 0 Row 62 -> Array 1 Row 47
+Compute MAJ in Array 1: ( Row 44, Row 47, Row 45 ) -> Row 61
+Compute MAJ in Array 0: ( C0, Row 8, Row 31 ) -> Row 35
+Compute XOR in Array 1: ( Row 52, Row 48, Row 56 ) -> Row 56
+Copy Array 0 Row 35 -> Array 1 Row 48
+Compute MAJ in Array 1: ( Row 61, Row 48, Row 56 ) -> Row 52
+Compute MAJ in Array 0: ( C0, Row 10, Row 31 ) -> Row 35
+Compute XOR in Array 1: ( Row 51, Row 54, Row 50 ) -> Row 50
+Copy Array 0 Row 35 -> Array 1 Row 51
+Compute MAJ in Array 1: ( Row 52, Row 51, Row 50 ) -> Row 54
+Compute MAJ in Array 0: ( C0, Row 12, Row 31 ) -> Row 35
+Compute XOR in Array 1: ( Row 59, Row 58, Row 55 ) -> Row 55
+Copy Array 0 Row 35 -> Array 1 Row 58
+Compute MAJ in Array 1: ( Row 54, Row 58, Row 55 ) -> Row 59
+Compute XOR in Array 0: ( Row 55, Row 37, Row 59 ) -> Row 59
+Copy Array 0 Row 59 -> Array 1 Row 62
+Compute MAJ in Array 1: ( Row 59, Row 60, Row 62 ) -> Row 63
+Compute MAJ in Array 0: ( C0, Row 16, Row 31 ) -> Row 37
+Compute XOR in Array 1: ( Row 19, Row 31, Row 20 ) -> Row 20
+Copy Array 0 Row 37 -> Array 1 Row 19
+Compute MAJ in Array 1: ( Row 63, Row 19, Row 20 ) -> Row 31
+Compute MAJ in Array 0: ( C0, Row 18, Row 31 ) -> Row 55
+Compute XOR in Array 1: ( Row 53, Row 21, Row 57 ) -> Row 57
+Copy Array 0 Row 55 -> Array 1 Row 21
+Compute MAJ in Array 1: ( Row 31, Row 21, Row 57 ) -> Row 53
+Compute MAJ in Array 0: ( C0, Row 20, Row 31 ) -> Row 35
+Compute XOR in Array 1: ( Row 46, Row 7, Row 49 ) -> Row 49
+Copy Array 0 Row 35 -> Array 1 Row 7
+Compute MAJ in Array 1: ( Row 53, Row 7, Row 49 ) -> Row 46
+Compute MAJ in Array 0: ( C0, Row 22, Row 31 ) -> Row 35
+Compute XOR in Array 1: ( Row 37, Row 6, Row 41 ) -> Row 41
+Copy Array 0 Row 35 -> Array 1 Row 6
+Compute MAJ in Array 1: ( Row 46, Row 6, Row 41 ) -> Row 37
+Compute MAJ in Array 0: ( C0, Row 24, Row 31 ) -> Row 35
+Compute XOR in Array 1: ( Row 26, Row 5, Row 25 ) -> Row 25
+Copy Array 0 Row 35 -> Array 1 Row 5
+Compute MAJ in Array 1: ( Row 37, Row 5, Row 25 ) -> Row 26
+Compute MAJ in Array 0: ( C0, Row 26, Row 31 ) -> Row 35
+Compute XOR in Array 1: ( Row 23, Row 0, Row 22 ) -> Row 22
+Copy Array 0 Row 35 -> Array 1 Row 0
+Compute MAJ in Array 1: ( Row 26, Row 0, Row 22 ) -> Row 23
+Compute XOR in Array 1: ( Row 15, Row 4, Row 24 ) -> Row 24
+Compute MAJ in Array 1: ( C0, Row 23, Row 24 ) -> Row 4
+Compute XOR in Array 1: ( Row 10, Row 8, Row 14 ) -> Row 14
+Compute MAJ in Array 1: ( Row 16, Row 4, Row 14 ) -> Row 8
+Compute XOR in Array 1: ( Row 17, Row 12, Row 9 ) -> Row 9
+Compute XOR in Array 0: ( Row 33, Row 63, Row 54 ) -> Row 54
+Compute MAJ in Array 1: ( Row 11, Row 8, Row 9 ) -> Row 10
+Compute XOR in Array 1: ( Row 40, Row 27, Row 43 ) -> Row 43
+Compute MAJ in Array 1: ( Row 13, Row 10, Row 43 ) -> Row 12
+Compute XOR in Array 1: ( C0, Row 12, Row 32 ) -> Row 32
+Compute MAJ in Array 0: ( C0, Row 0, Row 8 ) -> Row 33
+Compute MAJ in Array 0: ( Row 32, Row 48, Row 49 ) -> Row 32
+Compute MAJ in Array 0: ( C0, Row 7, Row 10 ) -> Row 48
+Compute XOR in Array 0: ( Row 48, Row 32, Row 33 ) -> Row 49
+Compute MAJ in Array 0: ( Row 50, Row 43, Row 44 ) -> Row 50
+Compute MAJ in Array 0: ( C0, Row 9, Row 12 ) -> Row 43
+Compute XOR in Array 0: ( Row 43, Row 50, Row 49 ) -> Row 44
+Compute MAJ in Array 1: ( Row 1, Row 2, Row 3 ) -> Row 1
+Compute MAJ in Array 0: ( C0, Row 11, Row 14 ) -> Row 63
+Copy Array 1 Row 1 -> Array 0 Row 35
+Compute XOR in Array 0: ( Row 63, Row 35, Row 44 ) -> Row 37
+Compute MAJ in Array 0: ( Row 40, Row 34, Row 51 ) -> Row 40
+Compute MAJ in Array 0: ( C0, Row 13, Row 16 ) -> Row 34
+Compute XOR in Array 0: ( Row 34, Row 40, Row 37 ) -> Row 51
+Compute XOR in Array 0: ( Row 57, Row 52, Row 51 ) -> Row 55
+Compute MAJ in Array 0: ( Row 47, Row 36, Row 42 ) -> Row 47
+Compute MAJ in Array 0: ( C0, Row 17, Row 20 ) -> Row 36
+Compute XOR in Array 0: ( Row 36, Row 47, Row 55 ) -> Row 42
+Compute MAJ in Array 0: ( C0, Row 19, Row 22 ) -> Row 59
+Compute XOR in Array 0: ( Row 59, Row 58, Row 42 ) -> Row 62
+Compute MAJ in Array 1: ( Row 30, Row 34, Row 35 ) -> Row 30
+Compute MAJ in Array 0: ( C0, Row 21, Row 24 ) -> Row 35
+Copy Array 0 Row 62 -> Array 1 Row 2
+Copy Array 0 Row 35 -> Array 1 Row 3
+Compute XOR in Array 1: ( Row 3, Row 30, Row 2 ) -> Row 15
+Compute MAJ in Array 1: ( Row 36, Row 33, Row 38 ) -> Row 36
+Compute MAJ in Array 0: ( C0, Row 23, Row 26 ) -> Row 35
+Copy Array 0 Row 35 -> Array 1 Row 17
+Compute XOR in Array 1: ( Row 17, Row 36, Row 15 ) -> Row 27
+Compute MAJ in Array 1: ( Row 39, Row 18, Row 29 ) -> Row 39
+Compute XOR in Array 1: ( C0, Row 39, Row 27 ) -> Row 18
+Compute MAJ in Array 1: ( Row 42, Row 28, Row 12 ) -> Row 42
+Compute XOR in Array 1: ( C0, Row 42, Row 18 ) -> Row 18
+Compute XOR in Array 1: ( C0, Row 43, Row 13 ) -> Row 13
+Compute XOR in Array 1: ( C0, Row 13, Row 10 ) -> Row 10
+Compute XOR in Array 0: ( C0, Row 56, Row 53 ) -> Row 53
+Compute XOR in Array 0: ( Row 38, Row 61, Row 41 ) -> Row 41
+Compute XOR in Array 0: ( Row 46, Row 39, Row 60 ) -> Row 60
+Compute XOR in Array 1: ( Row 45, Row 47, Row 44 ) -> Row 44
+Compute XOR in Array 1: ( Row 56, Row 48, Row 61 ) -> Row 61
+Compute XOR in Array 1: ( Row 50, Row 51, Row 52 ) -> Row 52
+Compute XOR in Array 1: ( Row 55, Row 58, Row 54 ) -> Row 54
+Compute XOR in Array 1: ( Row 62, Row 60, Row 59 ) -> Row 59
+Compute XOR in Array 1: ( Row 20, Row 19, Row 63 ) -> Row 63
+Compute XOR in Array 1: ( Row 57, Row 21, Row 31 ) -> Row 31
+Compute XOR in Array 1: ( Row 49, Row 7, Row 53 ) -> Row 53
+Compute XOR in Array 1: ( Row 41, Row 6, Row 46 ) -> Row 46
+Compute XOR in Array 1: ( Row 25, Row 5, Row 37 ) -> Row 37
+Compute XOR in Array 1: ( Row 22, Row 0, Row 26 ) -> Row 26
+Compute XOR in Array 1: ( C0, Row 24, Row 23 ) -> Row 23
+Compute XOR in Array 1: ( Row 14, Row 4, Row 16 ) -> Row 16
+Compute XOR in Array 1: ( Row 9, Row 8, Row 11 ) -> Row 11
+Compute MAJ in Array 0: ( C0, Row 0, Row 10 ) -> Row 38
+Compute MAJ in Array 0: ( Row 33, Row 32, Row 48 ) -> Row 33
+Compute MAJ in Array 0: ( C0, Row 7, Row 12 ) -> Row 32
+Compute XOR in Array 0: ( Row 32, Row 33, Row 38 ) -> Row 39
+Compute MAJ in Array 0: ( Row 49, Row 50, Row 43 ) -> Row 49
+Compute MAJ in Array 0: ( C0, Row 9, Row 14 ) -> Row 43
+Compute XOR in Array 0: ( Row 43, Row 49, Row 39 ) -> Row 46
+Copy Array 1 Row 1 -> Array 0 Row 48
+Compute MAJ in Array 0: ( Row 44, Row 48, Row 63 ) -> Row 44
+Compute MAJ in Array 0: ( C0, Row 11, Row 16 ) -> Row 48
+Compute XOR in Array 0: ( Row 48, Row 44, Row 46 ) -> Row 50
+Compute MAJ in Array 0: ( Row 37, Row 40, Row 34 ) -> Row 37
+Compute MAJ in Array 0: ( C0, Row 13, Row 18 ) -> Row 34
+Compute XOR in Array 0: ( Row 34, Row 37, Row 50 ) -> Row 40
+Compute MAJ in Array 0: ( Row 51, Row 52, Row 57 ) -> Row 51
+Compute MAJ in Array 0: ( C0, Row 15, Row 20 ) -> Row 52
+Compute XOR in Array 0: ( Row 52, Row 51, Row 40 ) -> Row 56
+Compute MAJ in Array 0: ( Row 55, Row 47, Row 36 ) -> Row 55
+Compute MAJ in Array 0: ( C0, Row 17, Row 22 ) -> Row 36
+Compute XOR in Array 0: ( Row 36, Row 55, Row 56 ) -> Row 47
+Compute MAJ in Array 0: ( Row 42, Row 58, Row 59 ) -> Row 42
+Compute MAJ in Array 0: ( C0, Row 19, Row 24 ) -> Row 57
+Compute XOR in Array 0: ( Row 57, Row 42, Row 47 ) -> Row 58
+Compute MAJ in Array 1: ( Row 2, Row 30, Row 3 ) -> Row 2
+Compute MAJ in Array 0: ( C0, Row 21, Row 26 ) -> Row 59
+Copy Array 1 Row 2 -> Array 0 Row 61
+Compute XOR in Array 0: ( Row 59, Row 61, Row 58 ) -> Row 62
+Compute MAJ in Array 1: ( Row 15, Row 36, Row 17 ) -> Row 15
+Copy Array 1 Row 15 -> Array 0 Row 35
+Compute XOR in Array 0: ( C0, Row 35, Row 62 ) -> Row 63
+Compute MAJ in Array 1: ( Row 27, Row 39, Row 42 ) -> Row 27
+Copy Array 1 Row 27 -> Array 0 Row 35
+Compute XOR in Array 0: ( C0, Row 35, Row 63 ) -> Row 63
+Compute MAJ in Array 0: ( C0, Row 0, Row 12 ) -> Row 35
+Compute MAJ in Array 0: ( Row 38, Row 33, Row 32 ) -> Row 38
+Compute MAJ in Array 0: ( C0, Row 7, Row 14 ) -> Row 32
+Compute XOR in Array 0: ( Row 32, Row 38, Row 35 ) -> Row 33
+Compute MAJ in Array 0: ( Row 39, Row 49, Row 43 ) -> Row 39
+Compute MAJ in Array 0: ( C0, Row 9, Row 16 ) -> Row 43
+Compute XOR in Array 0: ( Row 43, Row 39, Row 33 ) -> Row 49
+Compute MAJ in Array 0: ( Row 46, Row 44, Row 48 ) -> Row 46
+Compute MAJ in Array 0: ( C0, Row 11, Row 18 ) -> Row 44
+Compute XOR in Array 0: ( Row 44, Row 46, Row 49 ) -> Row 48
+Compute MAJ in Array 0: ( Row 50, Row 37, Row 34 ) -> Row 50
+Compute MAJ in Array 0: ( C0, Row 13, Row 20 ) -> Row 34
+Compute XOR in Array 0: ( Row 34, Row 50, Row 48 ) -> Row 37
+Compute MAJ in Array 0: ( Row 40, Row 51, Row 52 ) -> Row 40
+Compute MAJ in Array 0: ( C0, Row 15, Row 22 ) -> Row 51
+Compute XOR in Array 0: ( Row 51, Row 40, Row 37 ) -> Row 52
+Compute MAJ in Array 0: ( Row 56, Row 55, Row 36 ) -> Row 56
+Compute MAJ in Array 0: ( C0, Row 17, Row 24 ) -> Row 36
+Compute XOR in Array 0: ( Row 36, Row 56, Row 52 ) -> Row 55
+Compute MAJ in Array 0: ( Row 47, Row 42, Row 57 ) -> Row 47
+Compute MAJ in Array 0: ( C0, Row 19, Row 26 ) -> Row 42
+Compute XOR in Array 0: ( Row 42, Row 47, Row 55 ) -> Row 57
+Compute MAJ in Array 0: ( Row 58, Row 61, Row 59 ) -> Row 58
+Compute XOR in Array 0: ( C0, Row 58, Row 57 ) -> Row 59
+Copy Array 0 Row 62 -> Array 1 Row 0
+Compute MAJ in Array 1: ( Row 0, Row 15, Row 27 ) -> Row 0
+Copy Array 1 Row 0 -> Array 0 Row 61
+Compute XOR in Array 0: ( C0, Row 61, Row 59 ) -> Row 59
+Compute MAJ in Array 0: ( C0, Row 0, Row 14 ) -> Row 62
+Compute MAJ in Array 0: ( Row 35, Row 38, Row 32 ) -> Row 35
+Compute MAJ in Array 0: ( C0, Row 7, Row 16 ) -> Row 32
+Compute XOR in Array 0: ( Row 32, Row 35, Row 62 ) -> Row 38
+Compute MAJ in Array 0: ( Row 33, Row 39, Row 43 ) -> Row 33
+Compute MAJ in Array 0: ( C0, Row 9, Row 18 ) -> Row 39
+Compute XOR in Array 0: ( Row 39, Row 33, Row 38 ) -> Row 43
+Compute MAJ in Array 0: ( Row 49, Row 46, Row 44 ) -> Row 49
+Compute MAJ in Array 0: ( C0, Row 11, Row 20 ) -> Row 44
+Compute XOR in Array 0: ( Row 44, Row 49, Row 43 ) -> Row 46
+Compute MAJ in Array 0: ( Row 48, Row 50, Row 34 ) -> Row 48
+Compute MAJ in Array 0: ( C0, Row 13, Row 22 ) -> Row 34
+Compute XOR in Array 0: ( Row 34, Row 48, Row 46 ) -> Row 50
+Compute MAJ in Array 0: ( Row 37, Row 40, Row 51 ) -> Row 37
+Compute MAJ in Array 0: ( C0, Row 15, Row 24 ) -> Row 40
+Compute XOR in Array 0: ( Row 40, Row 37, Row 50 ) -> Row 51
+Compute MAJ in Array 0: ( Row 52, Row 56, Row 36 ) -> Row 52
+Compute MAJ in Array 0: ( C0, Row 17, Row 26 ) -> Row 36
+Compute XOR in Array 0: ( Row 36, Row 52, Row 51 ) -> Row 56
+Compute MAJ in Array 0: ( Row 55, Row 47, Row 42 ) -> Row 55
+Compute XOR in Array 0: ( C0, Row 55, Row 56 ) -> Row 42
+Compute MAJ in Array 0: ( Row 57, Row 58, Row 61 ) -> Row 57
+Compute XOR in Array 0: ( C0, Row 57, Row 42 ) -> Row 42
+Compute MAJ in Array 0: ( C0, Row 0, Row 16 ) -> Row 47
+Compute MAJ in Array 0: ( Row 62, Row 35, Row 32 ) -> Row 62
+Compute MAJ in Array 0: ( C0, Row 7, Row 18 ) -> Row 32
+Compute XOR in Array 0: ( Row 32, Row 62, Row 47 ) -> Row 35
+Compute MAJ in Array 0: ( Row 38, Row 33, Row 39 ) -> Row 38
+Compute MAJ in Array 0: ( C0, Row 9, Row 20 ) -> Row 33
+Compute XOR in Array 0: ( Row 33, Row 38, Row 35 ) -> Row 39
+Compute MAJ in Array 0: ( Row 43, Row 49, Row 44 ) -> Row 43
+Compute MAJ in Array 0: ( C0, Row 11, Row 22 ) -> Row 44
+Compute XOR in Array 0: ( Row 44, Row 43, Row 39 ) -> Row 49
+Compute MAJ in Array 0: ( Row 46, Row 48, Row 34 ) -> Row 46
+Compute MAJ in Array 0: ( C0, Row 13, Row 24 ) -> Row 34
+Compute XOR in Array 0: ( Row 34, Row 46, Row 49 ) -> Row 48
+Compute MAJ in Array 0: ( Row 50, Row 37, Row 40 ) -> Row 50
+Compute MAJ in Array 0: ( C0, Row 15, Row 26 ) -> Row 37
+Compute XOR in Array 0: ( Row 37, Row 50, Row 48 ) -> Row 40
+Compute MAJ in Array 0: ( Row 51, Row 52, Row 36 ) -> Row 51
+Compute XOR in Array 0: ( C0, Row 51, Row 40 ) -> Row 36
+Compute MAJ in Array 0: ( Row 56, Row 55, Row 57 ) -> Row 56
+Compute XOR in Array 0: ( C0, Row 56, Row 36 ) -> Row 36
+Compute MAJ in Array 0: ( C0, Row 0, Row 18 ) -> Row 52
+Compute MAJ in Array 0: ( Row 47, Row 62, Row 32 ) -> Row 47
+Compute MAJ in Array 0: ( C0, Row 7, Row 20 ) -> Row 32
+Compute XOR in Array 0: ( Row 32, Row 47, Row 52 ) -> Row 55
+Compute MAJ in Array 0: ( Row 35, Row 38, Row 33 ) -> Row 35
+Compute MAJ in Array 0: ( C0, Row 9, Row 22 ) -> Row 33
+Compute XOR in Array 0: ( Row 33, Row 35, Row 55 ) -> Row 38
+Compute MAJ in Array 0: ( Row 39, Row 43, Row 44 ) -> Row 39
+Compute MAJ in Array 0: ( C0, Row 11, Row 24 ) -> Row 43
+Compute XOR in Array 0: ( Row 43, Row 39, Row 38 ) -> Row 44
+Compute MAJ in Array 0: ( Row 49, Row 46, Row 34 ) -> Row 49
+Compute MAJ in Array 0: ( C0, Row 13, Row 26 ) -> Row 34
+Compute XOR in Array 0: ( Row 34, Row 49, Row 44 ) -> Row 46
+Compute MAJ in Array 0: ( Row 48, Row 50, Row 37 ) -> Row 48
+Compute XOR in Array 0: ( C0, Row 48, Row 46 ) -> Row 37
+Compute MAJ in Array 0: ( Row 40, Row 51, Row 56 ) -> Row 40
+Compute XOR in Array 0: ( C0, Row 40, Row 37 ) -> Row 37
+Compute MAJ in Array 0: ( C0, Row 0, Row 20 ) -> Row 50
+Compute MAJ in Array 0: ( Row 52, Row 47, Row 32 ) -> Row 52
+Compute MAJ in Array 0: ( C0, Row 7, Row 22 ) -> Row 32
+Compute XOR in Array 0: ( Row 32, Row 52, Row 50 ) -> Row 47
+Compute MAJ in Array 0: ( Row 55, Row 35, Row 33 ) -> Row 55
+Compute MAJ in Array 0: ( C0, Row 9, Row 24 ) -> Row 33
+Compute XOR in Array 0: ( Row 33, Row 55, Row 47 ) -> Row 35
+Compute MAJ in Array 0: ( Row 38, Row 39, Row 43 ) -> Row 38
+Compute MAJ in Array 0: ( C0, Row 11, Row 26 ) -> Row 39
+Compute XOR in Array 0: ( Row 39, Row 38, Row 35 ) -> Row 43
+Compute MAJ in Array 0: ( Row 44, Row 49, Row 34 ) -> Row 44
+Compute XOR in Array 0: ( C0, Row 44, Row 43 ) -> Row 34
+Compute MAJ in Array 0: ( Row 46, Row 48, Row 40 ) -> Row 46
+Compute XOR in Array 0: ( C0, Row 46, Row 34 ) -> Row 34
+Compute MAJ in Array 0: ( C0, Row 0, Row 22 ) -> Row 40
+Compute MAJ in Array 0: ( Row 50, Row 52, Row 32 ) -> Row 50
+Compute MAJ in Array 0: ( C0, Row 7, Row 24 ) -> Row 32
+Compute XOR in Array 0: ( Row 32, Row 50, Row 40 ) -> Row 48
+Compute MAJ in Array 0: ( Row 47, Row 55, Row 33 ) -> Row 47
+Compute MAJ in Array 0: ( C0, Row 9, Row 26 ) -> Row 33
+Compute XOR in Array 0: ( Row 33, Row 47, Row 48 ) -> Row 49
+Compute MAJ in Array 0: ( Row 35, Row 38, Row 39 ) -> Row 35
+Compute XOR in Array 0: ( C0, Row 35, Row 49 ) -> Row 38
+Compute MAJ in Array 0: ( Row 43, Row 44, Row 46 ) -> Row 43
+Compute XOR in Array 0: ( C0, Row 43, Row 38 ) -> Row 38
+Compute MAJ in Array 0: ( C0, Row 0, Row 24 ) -> Row 39
+Compute MAJ in Array 0: ( Row 40, Row 50, Row 32 ) -> Row 40
+Compute MAJ in Array 0: ( C0, Row 7, Row 26 ) -> Row 32
+Compute XOR in Array 0: ( Row 32, Row 40, Row 39 ) -> Row 44
+Compute MAJ in Array 0: ( Row 48, Row 47, Row 33 ) -> Row 48
+Compute XOR in Array 0: ( C0, Row 48, Row 44 ) -> Row 33
+Compute MAJ in Array 0: ( Row 49, Row 35, Row 43 ) -> Row 49
+Compute XOR in Array 0: ( C0, Row 49, Row 33 ) -> Row 33
+Compute MAJ in Array 0: ( C0, Row 0, Row 26 ) -> Row 35
+Compute MAJ in Array 0: ( Row 39, Row 40, Row 32 ) -> Row 39
+Compute MAJ in Array 0: ( Row 44, Row 48, Row 49 ) -> Row 44
+Compute MAJ in Array 0: ( Row 35, Row 39, Row 44 ) -> Row 32
+Compute XOR in Array 0: ( C0, Row 39, Row 35 ) -> Row 35
+Compute XOR in Array 0: ( C0, Row 35, Row 44 ) -> Row 44
+
+Finish:
+PO 0 in Array 1 Row 32
+PO 1 in Array 1 Row 18
+PO 2 in Array 1 Row 10
+PO 3 in Array 0 Row 45
+PO 4 in Array 0 Row 53
+PO 5 in Array 0 Row 41
+PO 6 in Array 0 Row 60
+PO 7 in Array 0 Row 54
+PO 8 in Array 1 Row 44
+PO 9 in Array 1 Row 61
+PO 10 in Array 1 Row 52
+PO 11 in Array 1 Row 54
+PO 12 in Array 1 Row 59
+PO 13 in Array 1 Row 63
+PO 14 in Array 1 Row 31
+PO 15 in Array 1 Row 53
+PO 16 in Array 1 Row 46
+PO 17 in Array 1 Row 37
+PO 18 in Array 1 Row 26
+PO 19 in Array 1 Row 23
+PO 20 in Array 1 Row 16
+PO 21 in Array 1 Row 11
+PO 22 in Array 0 Row 63
+PO 23 in Array 0 Row 59
+PO 24 in Array 0 Row 42
+PO 25 in Array 0 Row 36
+PO 26 in Array 0 Row 37
+PO 27 in Array 0 Row 34
+PO 28 in Array 0 Row 38
+PO 29 in Array 0 Row 33
+PO 30 in Array 0 Row 32
+PO 31 in Array 0 Row 44
